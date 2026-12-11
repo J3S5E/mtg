@@ -1,0 +1,96 @@
+1 Ancient Tomb
+1 Anguirus, Armored Killer
+1 Animar, Soul of Elements
+1 Apex Devastator
+1 Arcane Signet
+1 Archipelagore
+1 Auspicious Starrix
+1 Barkchannel Pathway
+1 Beast Whisperer
+1 Blasphemous Act
+1 Brainstorm
+1 Breeding Pool
+1 Cascade Bluffs
+1 Command Tower
+1 Cragcrown Pathway
+1 Craterhoof Behemoth
+1 Cyclonic Rift
+1 Darksteel Myr
+1 Eladamri, Korvecdal
+1 Etali, Primal Conqueror
+1 Fabled Passage
+1 Fanatic of Rhonas
+1 Farseek
+1 Fiendish Duo
+1 Finale of Devastation
+1 Fire-Lit Thicket
+1 Flooded Grove
+4 Forest
+1 Frontier Bivouac
+1 Garruk's Uprising
+1 Ghalta, Primal Hunger
+1 Ghalta, Stampede Tyrant
+1 God-Eternal Rhonas
+1 Gwenna, Eyes of Gaea
+1 Halimar Depths
+1 Heroic Intervention
+1 Hinterland Harbor
+1 Ilharg, the Raze-Boar
+2 Island
+1 Kodama of the East Tree
+1 Kogla, the Titan Ape
+1 Lifecrafter's Bestiary
+1 Lore Drakkis
+1 Lurking Predators
+1 Maelstrom Wanderer
+1 Mana Confluence
+1 Mana Drain
+1 Migratory Greathorn
+1 Mosswort Bridge
+2 Mountain
+1 Nyxbloom Ancient
+1 Omniscience
+1 One with the Multiverse
+1 Overwhelming Stampede
+1 Parcelbeast
+1 Path of Ancestry
+1 Ponder
+1 Pouncing Shoreshark
+1 Prismatic Vista
+1 Quartzwood Crasher
+1 Questing Beast
+1 Radha, Heart of Keld
+1 Rejuvenating Springs
+1 Rhythm of the Wild
+1 Riverglide Pathway
+1 Rockfall Vale
+1 Rootbound Crag
+1 Sawtusk Demolisher
+1 Scalding Tarn
+1 Sea-Dasher Octopus
+1 Selvala's Stampede
+1 Sensei's Divining Top
+1 Silverback Elder
+1 Slippery Bogle
+1 Sol Ring
+1 Steam Vents
+1 Stomping Ground
+1 Stonehoof Chieftain
+1 Strionic Resonator
+1 Sulfur Falls
+1 Surrak and Goreclaw
+1 Tamiyo's Safekeeping
+1 Temple of Abandon
+1 Temple of Epiphany
+1 Temple of Mystery
+1 The Great Henge
+1 Training Center
+1 Tyvar, the Pummeler
+1 Unnatural Growth
+1 Vivien, Monsters' Advocate
+1 Vizier of the Menagerie
+1 Worldly Tutor
+1 Worldspine Wurm
+1 Zopandrel, Hunger Dominus
+
+1 Ghidorah, King of the Cosmos

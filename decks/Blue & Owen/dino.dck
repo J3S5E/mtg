@@ -1,0 +1,94 @@
+1 [NCC:66] Agent's Toolkit
+1 [DFT:151] Agonasaur Rex
+1 [LCC:232] Apex Altisaur
+1 [EOC:53] Arcane Signet
+1 [EOC:93] Beast Within
+1 [DMR:151] Birds of Paradise
+1 [BRC:113] Blasphemous Act
+1 [LCI:134] Bonehoard Dracosaur
+1 [EOE:251] Breeding Pool
+1 [XLN:179] Carnage Tyrant
+1 [2X2:320] Cavern of Souls
+1 [REX:26] Command Tower
+1 [REX:2] Cresting Mosasaurus
+1 [EOC:95] Cultivate
+1 [LCC:90] Curious Altisaur
+1 [REX:20] Dino DNA
+1 [WHO:273] Dreamroot Cascade
+1 [MH3:152] Fanatic of Rhonas
+1 [RVR:347] Farseek
+1 [CMM:289] Finale of Devastation
+5 [REX:25] Forest
+1 [M21:186] Garruk's Uprising
+1 [FDN:222] Ghalta, Primal Hunger
+1 [LCI:185] Ghalta, Stampede Tyrant
+1 [MH3:156] Gift of the Viper
+1 [LCI:191] Hulking Raptor
+1 [REX:4] Hunting Velociraptor
+2 [REX:22] Island
+1 [LCC:245] Kodama's Reach
+1 [MOM:244] Kogla and Yidaro
+1 [REX:5] Life Finds a Way
+1 [LCC:228] Marauding Raptor
+1 [MH2:250] Misty Rainforest
+1 [FIC:407] Mossfire Valley
+1 [TDC:379] Mosswort Bridge
+4 [REX:24] Mountain
+1 [EOC:101] Nature's Lore
+1 [MH3:302] Nesting Grounds
+1 [LCI:278] Pit of Offerings
+1 [LCC:281] Quartzwood Crasher
+1 [J25:704] Rampant Growth
+1 [REX:18] Ravenous Tyrannosaurus
+1 [LCC:251] Regal Behemoth
+1 [DFT:177] Regal Imperiosaur
+1 [CMM:424] Rejuvenating Springs
+1 [MKC:181] Return of the Wildspeaker
+1 [RNA:201] Rhythm of the Wild
+1 [WOC:130] Rishkar's Expertise
+1 [MID:266] Rockfall Vale
+1 [LCC:256] Runic Armasaur
+1 [REX:6] Savage Order
+1 [LCC:257] Savage Stomp
+1 [MH2:254] Scalding Tarn
+1 [LCC:93] Scion of Calamity
+1 [NCC:312] Slippery Bogbonder
+1 [OTJ:180] Smuggler's Surprise
+1 [TDC:106] Sol Ring
+1 [BBD:85] Spire Garden
+1 [EOE:258] Stomping Ground
+1 [DMR:179] Sylvan Library
+1 [LCI:212] The Skullspore Nexus
+1 [J22:92] Thrashing Brontodon
+1 [CMM:913] Three Visits
+1 [MKM:269] Thundering Falls
+1 [LCC:261] Topiary Stomper
+1 [CMM:434] Training Center
+1 [MAT:24] Tranquil Frillback
+1 [CMM:1049] Tyrite Sanctum
+1 [BIG:20] Vaultborn Tyrant
+1 [AFC:149] Warstorm Surge
+1 [MH3:467] Wooded Foothills
+1 [LCC:88] Wrathful Raptors
+1 [SLD:1390] Rampaging Ferocidon
+1 [SLD:740] Colossal Dreadmaw
+1 [SLD:741] Chaos Warp
+1 [PRM:88404] Barkchannel Pathway
+1 [PRM:83856] Cragcrown Pathway
+1 [PELD:240p] Castle Garenbrig
+1 [MOM:137] Etali, Primal Conqueror
+1 [SLD:1389] Etali, Primal Storm
+1 [SLD:1391] Polyraptor
+1 [DRC:163] Karplusan Forest
+1 [IKO:250] Ketria Triome
+1 [JMP:410] Lurking Predators
+1 [CLB:591] Monster Manual
+1 [RIX:45] Nezahal, Primal Tide
+1 [CMR:353] Path of Ancestry
+1 [SLD:1393] Regisaur Alpha
+1 [SLD:1392] Wayward Swordtooth
+1 [REX:7] Welcome to . . .
+SB: 1 [REX:8] Blue, Loyal Raptor
+SB: 1 [REX:16] Owen Grady, Raptor Trainer
+LAYOUT MAIN:(1,6)(CARD_TYPE,false,10)|([NCC:66],[EOC:53],[REX:20],[TDC:106],[LCI:212],[CLB:591])([DFT:151],[LCC:232],[DMR:151],[LCI:134],[XLN:179],[REX:2],[LCC:90],[MH3:152],[FDN:222],[LCI:185],[LCI:191],[REX:4],[MOM:244],[LCC:228],[LCC:281],[SLD:1390],[REX:18],[LCC:251],[DFT:177],[LCC:256],[LCC:93],[NCC:312],[J22:92],[LCC:261],[MAT:24],[BIG:20],[LCC:88],[SLD:740],[MOM:137],[SLD:1389],[SLD:1391],[RIX:45],[SLD:1393],[SLD:1392])([M21:186],[REX:5],[RNA:201],[DMR:179],[AFC:149],[JMP:410],[REX:7])([EOC:93],[MH3:156],[MKC:181],[OTJ:180],[SLD:741])([EOE:251],[2X2:320],[REX:26],[WHO:273],[REX:25],[REX:25],[REX:25],[REX:25],[REX:25],[REX:22],[REX:22],[MH2:250],[FIC:407],[TDC:379],[REX:24],[REX:24],[REX:24],[REX:24],[MH3:302],[LCI:278],[CMM:424],[MID:266],[MH2:254],[BBD:85],[EOE:258],[MKM:269],[CMM:434],[CMM:1049],[MH3:467],[PRM:88404],[PRM:83856],[PELD:240p],[DRC:163],[IKO:250],[CMR:353])([BRC:113],[EOC:95],[RVR:347],[CMM:289],[LCC:245],[EOC:101],[J25:704],[WOC:130],[REX:6],[LCC:257],[CMM:913])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([REX:16],[REX:8])

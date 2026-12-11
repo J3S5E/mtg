@@ -1,0 +1,89 @@
+1 Abrade
+1 Adrix and Nev, Twincasters
+1 Agna Qel'a
+1 Airship Engine Room
+1 Animal Sanctuary
+1 Arcane Denial
+1 Arcane Signet
+1 Bala Ged Recovery
+1 Balamb Garden
+1 Banner of Kinship
+1 Barkchannel Pathway
+1 Baron, Airship Kingdom
+1 Beast Whisperer
+1 Beastmaster Ascension
+1 Bleeding Woods
+1 Botanical Sanctum
+1 Breeding Pool
+1 Cavern of Souls
+1 Cinder Glade
+1 Command Tower
+1 Copperline Gorge
+1 Counterspell
+1 Cragcrown Pathway
+1 Cultivate
+1 Curiosity Crafter
+1 Darksteel Plate
+1 Decanter of Endless Water
+1 Dictate of Kruphix
+1 Dreamroot Cascade
+1 Eroded Canyon
+1 Essence Warden
+1 Explore
+1 Farseek
+1 Font of Mythos
+1 Forced Fruition
+8 Forest
+1 Frontier Bivouac
+1 Frostboil Snarl
+1 Ghirapur Orrery
+1 Gongaga, Reactor Town
+1 Growing Rites of Itlimoc
+1 Growth Spiral
+1 Guadosalam, Farplane Gateway
+1 Heartbeat of Spring
+1 Heroic Intervention
+1 Horn of Greed
+1 Howling Mine
+1 Humble Defector
+1 Hydroelectric Specimen
+1 Impact Tremors
+6 Island
+1 Jace, Wielder of Mysteries
+1 Junk Winder
+1 Kami of the Crescent Moon
+1 Kaseto, Orochi Archmage
+1 Lightning Greaves
+1 Lorescale Coatl
+1 Mikokoro, Center of the Sea
+1 Mind Over Matter
+1 Mountain
+1 Mystical Tutor
+1 Ohran Frostfang
+1 Overwhelming Denial
+1 Overwhelming Stampede
+1 Parallel Lives
+1 Primal Vigor
+1 Propaganda
+1 Prosperity
+1 Prosperous Innkeeper
+1 Psychosis Crawler
+1 Rampant Growth
+1 Rites of Flourishing
+1 Riverglide Pathway
+1 Sakura-Tribe Elder
+1 Seedborn Muse
+1 Seshiro the Anointed
+1 Shared Animosity
+1 Sink into Stupor
+1 Skyshroud Claim
+1 Sol Ring
+1 Swiftfoot Boots
+1 Temple Bell
+1 Thought Vessel
+1 Triumph of the Hordes
+1 Wheel of Fortune
+1 Windfall
+1 Worldly Tutor
+
+1 Xyris, the Writhing Storm

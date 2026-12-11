@@ -1,0 +1,15 @@
+1 Squirrel (TBLB) 23
+1 Treasure (TBLB) 29
+1 Food (TBLB) 27
+1 Eldrazi (TBLC) 2
+1 Clue (TBLC) 37
+1 Pest (TBLC) 34
+1 Shapeshifter (TBLC) 15
+1 Spider (TBLC) 31
+1 Blood (TBLC) 36
+1 Human Soldier (TBLC) 7
+1 Wolf (TBLC) 32
+1 Wolf (TBLC) 35
+1 Rat (TBLC) 19
+1 Raccoon (TBLC) 29
+1 Goat (TBLC) 5

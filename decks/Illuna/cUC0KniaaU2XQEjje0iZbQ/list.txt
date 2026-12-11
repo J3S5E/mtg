@@ -1,0 +1,74 @@
+1 Abrade
+1 Aether Gale
+1 Boon of the Wish-Giver
+1 Call the Scions
+1 Callous Dismissal
+1 Chatterstorm
+1 Command Tower
+1 Creative Outburst
+1 Decimate
+1 Defend the Rider
+1 Dire-Strain Rampage
+1 Disdainful Stroke
+1 Dragon Fodder
+1 Drawn from Dreams
+1 Edge of Autumn
+1 Elemental Eruption
+1 Emergent Sequence
+1 Empty the Warrens
+1 Eureka Moment
+1 Exotic Orchard
+1 Explore
+1 Explosive Vegetation
+1 Fiery Encore
+1 Flip the Switch
+10 Forest
+1 Ghostfire Slice
+1 Glimpse the Impossible
+1 Grow from the Ashes
+1 Hard Evidence
+1 Haunting Imitation
+1 Hunting Pack
+1 Hypothesizzle
+1 Ignite Memories
+1 Inscription of Insight
+1 Interpret the Signs
+1 Into the Fae Court
+1 Into the Story
+1 Invert/Invent
+10 Island
+1 Mana Leak
+1 Mind's Desire
+1 Mogg Alarm
+1 Molten Birth
+10 Mountain
+1 Myriad Landscape
+1 Mystic Confluence
+1 Negate
+1 Omniscience
+1 Opportunity
+1 Overflowing Insight
+1 Plan the Heist
+1 Ral's Reinforcements
+1 Read the Tides
+1 Reap the Past
+1 Return to Nature
+1 Road/Ruin
+1 Rowdy Research
+1 Rush of Knowledge
+1 Said/Done
+1 Saproling Migration
+1 Search for Tomorrow
+1 Spring/Mind
+1 Startle
+1 Supreme Will
+1 Tamiyo's Epiphany
+1 Terramorph
+1 Thriving Bluff
+1 Thriving Grove
+1 Thriving Isle
+1 Ugin's Insight
+1 Vastwood Surge
+1 Walk the Aeons
+
+1 Illuna, Apex of Wishes

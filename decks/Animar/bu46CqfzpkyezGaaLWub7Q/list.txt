@@ -1,0 +1,90 @@
+1 All Is Dust
+1 Arena of Glory
+1 Benthic Anomaly
+1 Bountiful Landscape
+1 Breeding Pool
+1 Cascade Bluffs
+1 Chittering Dispatcher
+1 Command Tower
+1 Conduit of Ruin
+1 Crystal Shard
+1 Cultivate
+1 Cyclonic Rift
+1 Dragon Fangs
+1 Drowner of Hope
+1 Drowner of Truth
+1 Echoes of Eternity
+1 Eldrazi Temple
+1 Eldritch Immunity
+1 Emrakul, the Exigent Doom
+1 Emrakul, the Promised End
+1 Emrakul, the World Anew
+1 Fierce Guardianship
+1 Fire-Lit Thicket
+1 Flooded Grove
+5 Forest
+1 Forsaken Monument
+1 From Beyond
+1 Glaring Fleshraker
+1 Guardian Project
+1 Hall of Echoes
+1 Hardened Scales
+1 Herald of Kozilek
+1 Hideous Taskmaster
+5 Island
+1 It That Heralds the End
+1 Karplusan Forest
+1 Kindred Discovery
+1 Kodama's Reach
+1 Kozilek, Butcher of Truth
+1 Kozilek, the Broken Reality
+1 Kozilek, the Great Distortion
+1 Kozilek's Unsealing
+1 Lightning Greaves
+1 Mana Drain
+1 March of Swirling Mist
+1 Matter Reshaper
+1 Mind Stone
+1 Mistrise Village
+4 Mountain
+1 Nature's Lore
+1 Nulldrifter
+1 Oblivion Sower
+1 Ozolith, the Shattered Spire
+1 Path of Annihilation
+1 Plaza of Heroes
+1 Prismatic Lens
+1 Return of the Wildspeaker
+1 Sea Gate Restoration
+1 Shatterskull Smashing
+1 Shivan Reef
+1 Snapping Voidcraw
+1 Sol Ring
+1 Sowing Mycospawn
+1 Spawnbed Protector
+1 Steam Vents
+1 Stomping Ground
+1 Tempt with Discovery
+1 Temur Ascendancy
+1 Territory Culler
+1 Thought-Knot Seer
+1 Thran Dynamo
+1 Turntimber Symbiosis
+1 Ugin, Eye of the Storms
+1 Ugin, the Spirit Dragon
+1 Ugin's Binding
+1 Ugin's Labyrinth
+1 Ulamog, the Ceaseless Hunger
+1 Ulamog, the Defiler
+1 Ulamog, the Infinite Gyre
+1 Urza's Mine
+1 Urza's Power Plant
+1 Urza's Tower
+1 Void Grafter
+1 Void Shatter
+1 Wastescape Battlemage
+1 Windfall
+1 World Breaker
+1 Yavimaya Coast
+
+1 Animar, Soul of Elements

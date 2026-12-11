@@ -1,0 +1,91 @@
+1 Aggravated Assault
+1 Ancient Tomb
+1 Arid Mesa
+1 Azusa, Lost but Seeking
+1 Bala Ged Recovery
+1 Barkchannel Pathway
+1 Beanstalk Giant
+1 Beluna Grandsquall
+1 Bloodstained Mire
+1 Bonecrusher Giant
+1 Boseiju, Who Endures
+1 Brazen Borrower
+1 Chromatic Lantern
+1 Combat Celebrant
+1 Commander's Sphere
+1 Cragcrown Pathway
+1 Dryad of the Ilysian Grove
+1 Entish Restoration
+1 Etali, Primal Storm
+1 Faldorn, Dread Wolf Herald
+1 Firewild Borderpost
+1 Flooded Strand
+1 Forbidden Orchard
+5 Forest
+1 Frolicking Familiar
+1 Fury of the Horde
+1 Glasspool Mimic
+1 Grabby Giant
+1 Green Slime
+1 Guided Passage
+1 Hadana's Climb
+1 Harrow
+1 Hearth Elemental
+1 Horned Loch-Whale
+1 Illithid Harvester
+4 Island
+1 Jadzi, Oracle of Arcavios
+1 Khalni Ambush
+1 Lovestruck Beast
+1 Merchant of the Vale
+1 Minamo, School at Water's Edge
+1 Misty Rainforest
+1 Monster Manual
+1 Moonshae Pixie
+4 Mountain
+1 Okina, Temple to the Grandfathers
+1 Oko, Thief of Crowns
+1 Oracle of Mul Daya
+1 Otawara, Soaring City
+1 Polluted Delta
+1 Primal Amulet
+1 Ral, Storm Conduit
+1 Rashmi and Ragavan
+1 Rashmi, Eternities Crafter
+1 Rhystic Study
+1 Rivendell
+1 Riverglide Pathway
+1 Rosethorn Acolyte
+1 Sage of the Beyond
+1 Savage Beating
+1 Scalding Tarn
+1 Seedborn Muse
+1 Seize the Day
+1 Shinka, the Bloodsoaked Keep
+1 Song of Creation
+1 Stormkeld Vanguard
+1 Sword Coast Serpent
+1 Sword of Feast and Famine
+1 Sword of Forge and Frontier
+1 Taiga
+1 Tempest Hart
+1 The Lost and the Damned
+1 Tlincalli Hunter
+1 Tropical Island
+1 Turntimber Symbiosis
+1 Two-Handed Axe
+1 Two-Headed Hunter
+1 Verdant Catacombs
+1 Verdant Mastery
+1 Virtue of Courage
+1 Virtue of Knowledge
+1 Virtue of Strength
+1 Volcanic Island
+1 Windswept Heath
+1 Wooded Foothills
+1 Yavimaya, Cradle of Growth
+1 Young Blue Dragon
+1 Young Red Dragon
+
+1 Haldan, Avid Arcanist
+1 Pako, Arcane Retriever

@@ -1,0 +1,6 @@
+1 Human Soldier (TLTR) 1
+1 Human Soldier (TLTR) 2
+1 Human (TLTC) 4
+1 Human Knight (TLTC) 9
+1 Treasure (TLTR) 12
+1 The Monarch (TLTC) 15

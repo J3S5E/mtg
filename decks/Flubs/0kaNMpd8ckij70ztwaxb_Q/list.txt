@@ -1,0 +1,85 @@
+1 Abundance
+1 Ancient Grudge
+1 Anje's Ravager
+1 Awesome Android
+1 Barbarian Ring
+1 Basking Rootwalla
+1 Blazing Rootwalla
+1 Blessed Respite
+1 Breakthrough
+1 Cinder Glade
+1 Cloud of Faeries
+1 Cloudstone Curio
+1 Command Tower
+1 Crookshank Kobolds
+1 Deep Analysis
+1 Desolate Lighthouse
+1 Dragon's Rage Channeler
+1 Eldritch Evolution
+1 Endless One
+1 Eruth, Tormented Prophet
+1 Escape Tunnel
+1 Eternal Witness
+1 Evolving Wilds
+1 Exotic Orchard
+1 Explore
+1 Faithless Looting
+1 Fertile Ground
+7 Forest
+1 Frantic Search
+1 Frontier Bivouac
+1 Glint-Horn Buccaneer
+1 Grapeshot
+1 Growth Spiral
+1 Gruul Turf
+1 Hinterland Harbor
+1 Impact Tremors
+1 Inti, Seneschal of the Sun
+6 Island
+1 Izzet Boilerworks
+1 Kobolds of Kher Keep
+1 Land Grant
+1 Lightning Bolt
+1 Llanowar Elves
+1 Malcolm, Keen-Eyed Navigator
+1 Memory's Journey
+1 Molten Gatekeeper
+1 Mossfire Valley
+6 Mountain
+1 Neoform
+1 Noose Constrictor
+1 Ornithopter
+1 Outpost Siege
+1 Overflowing Basin
+1 Party Thrasher
+1 Peerless Recycling
+1 Peregrine Drake
+1 Perennial Behemoth
+1 Planar Genesis
+1 Reclaim
+1 Regrowth
+1 Rograkh, Son of Rohgahh
+1 Rootbound Crag
+1 Shivan Reef
+1 Shrieking Drake
+1 Simic Growth Chamber
+1 Skirk Prospector
+1 Slogurk, the Overslime
+1 Snap
+1 Song of Creation
+1 Strike It Rich
+1 Sulfur Falls
+1 Terramorphic Expanse
+1 Timeless Witness
+1 Tormod's Crypt
+1 Trophy Mage
+1 Ugin's Conjurant
+1 Underworld Breach
+1 Utopia Sprawl
+1 Welding Jar
+1 Wild Cantor
+1 Wild Growth
+1 Wild Mongrel
+1 Yavimaya Coast
+
+1 Flubs, the Fool

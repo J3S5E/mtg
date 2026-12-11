@@ -1,0 +1,77 @@
+Primer
+
+Preface: As much as I’d prefer to keep this description short & sweet the main textbox is character limited.
+
+Now, honestly this deck is not complicated! Primer is probably unnecessary. Beauty of Maelstrom Wanderer is you can simply play your favorite cards, not necessarily even the best cards, and still generally do quite well. This has been my pet deck for a decade, and I only play cards I find effective, fun, and crucially with art I love! Over the years it has taken a revision here & there, but my deck is a work of art to me.
+
+Anyway, taken as a whole my list should offer you a wide range of creatures, suited for many roles which maintain a consistent threat presence, and a few very impactful sorceries as a cherry on top. Maelstrom Wanderer still retains that wholesome old school Commander fun. Has it aged? Definitely, but being able to play your favorite creatures, and splashy spells, all free of charge never gets old, but the game of gambling with cascades keeps the whole table engaged.
+
+A high Bracket 3 is a pretty fair estimation of the strength of my deck. Partially simply due to the gambling of cascades, and I want to keep this deck around the power level it’s at now.
+
+A Brief Consideration on Opening Hands
+
+Generally early game kill spells are rather rare in Bracket Three, and the wide suite of 2-4 CMC creature based ramp offer consistent value, and ideally an opening hand would have a nice spread of these gas cards. Ex. Three Lands, Mana Rock, Mana Dork, Ramp Spell, Midrange Value Creature, & possibly a Draw / Value Engine. In whatever form such a value engine presents itself. With a little variation naturally, you really need to start cascading by turn five. Ideally turn four. About as fast as can be expected in average Bracket Three games, but if the stars align this hits hard at a high three level. Cascades are akin to gambling though, and every game plays differently, which is why Wanderer is the perfect old school style commander!
+
+Early Game: Having gotten that preface out of the way, basically you simply ramp as hard as possible early game until you can start cascading ideally around turn four or five. Early game artifacts & ramp spells obviously help, but in my experience prioritize mulligans for the 2 CMC mana dorks. Bloom Tender, Fanatic of Rhonas, & Biophagus, as they get the three & four drop value creatures out. Very efficient mana dorks (Selvala, Heart of the Wilds & Gwenna, Eyes of Gaea), and ones that allow extra land drops (ex. Oracle of Mul Daya & Icetill Explorer), even treasures (ex. Professional Face-Breaker), or card draw via everyone’s favorite squirrel Toski, Bearer of Secrets.
+
+Even though cascade is an excellent mode of card advantage, you still want to have draw engines to keep the higher CMC threats incoming! Mystic Remora, Consecrated Sphinx, and even The Great Henge all work well here too. Bonus points go to Sylvan Library for being able to sculpt your cascades! Sensei’s Divining Top can also manage this; however it costs mana, and might set back Maelstrom from dropping that turn. Personally I just cast him, utilize the top before & after, and if possible bounce our commander to cascade again.
+
+Early game threats can be an excellent way to keep opponents at a distance while drawing cards and ramping! Try pairing a Mossborn Hydra with fetch lands and Planar Engineering! Real fun. Copy cards can help us ramp up as well, multiply threats, or double up on utility creatures. Clever Impersonator and Phantasmal Image cover us here.
+
+Midgame Plan & Threats: My list has a pretty solid midrange game via creatures. Namely the flyers are nice ways to connect and cut away a little of an opponent’s life total. We have Dragonhawk, Fate’s Tempest, Goldspan Dragon, and Terror of the Peaks which all work wonders! Recent addition is Marang River Regent. Giant flier, with bounce effects (potentially even targeting Wanderer to cascade again), and the added draw spell is just the cherry on top! If budget were no concern the Ancient Dragons are basically auto includes, but those dragons become late game threats, and these midgame threats still fill a needed role that still retain value into the late game.
+
+Late Game High Value Cascades:
+
+An often overlooked method of value is by using combat tricks and extra combats. Although my Narset, Enlightened Exile deck has perfected combat tricks, Maelstrom here has Savage Beating and Seize the Day. Which can help us make up for a weaker board presence or simply end the game outright. However not being able to entwine Savage Beating mid cascade is unfortunate, but having redundant effects from cards such as Combat Celebrant cover us well. As for combat tricks we have Neyith of the Dire Hunt, Ilharg the Raze-Boar, and in a sense the classic Craterhoof Behemoth fits that bill. Burn is also a great passive way to cut away life totals without necessarily hitting opponents. Keeper of Secrets and Dragonhawk, Fate’s Tempest contribute well here too.
+
+However everyone wants the big titans coming out early and fast. Understandable. Tyrranax Rex is a very scary card for opponents to contend with, and I have been called evil for playing him… however, a deck needs a solid way to kill Lifegain decks. For average games, everyone’s favorite Plesiosaur Nezahal, Primal Tide is always a welcome cascade. Fills up our hand late game and still smacks people around. A Mirrorform pretty much always ends games, and in a very fun way. Ever turn a board of eight creatures, enchantments, and artifacts into Vaultborn Tyrants? Nearly unkillable, huge lifegain, and enormous card draw is a huge play. I have followed that up with a Craterhoof Behemoth and Savage Beating too! Regardless, you should see the terror in people’s faces when a Fiery Emancipation hits the table! However, keep in mind that mid range threats in combination with haste should not be overlooked compared to the high CMC threats.
+
+Other high value cascade targets in my list you can find in the section below.
+
+Problems with Cascade & the Toolbox Solution:
+
+First age old problem with Wanderer is exclusively cascading into ramp. Top deck filtering can to an extent dig us out of that hole, but the best way to counter this issue is simply by bouncing him to cascade again. Via Sanctum of Eternity and sacrificing him via High Market! People always overlook the utility lands.
+
+Second problem is an inability to interact with the board without clogging up cascades, and no amount of top deck manipulation can consistently dig us out of that hole. Therefore we will need to get creative with creature based interaction, and even combat tricks as a creative pseudo-boardwipe. Hullbreaker Horror is an excellent weapon... similarly is Marang River Regent… Balefire Dragon as a board wipe... Silverback Elder or Kogla, the Titan Ape as anti-artifact utility… Terror of the Peaks as spot removal… see what I mean?
+
+You cannot cascade into an overloaded Cyclonic Rift, and thus being creative sticking interaction to our beaters is simply necessary.
+
+We still have Chaos Warp for the thematic elements, but it still counts! Cryptic Command deserves its slot as you can choose other useful modes rather than it being a strict counter. Tapping down the board can result in a win quite handedly. Our Anzrag’s Rampage is our main outlet for artifact hate, which synregizes exceptionally well here, and can still put out a beater when cascaded into. Which solves the main problem of stuffing interaction in a cascade deck where you gunk up cascades with ramp, artifacts, or mediocre interaction.
+
+Lastly Delayed Fireball Blast is far and away the most synergistic boardwipe I have seen for a Wanderer deck. Perhaps another exists, but I cannot see another option. Sadly it earns that price tag, but of course another will be fine too.
+
+On another note, in the updates section, you can read further on the additional spell based interaction I have slotted in recently.
+
+Recent Changes:
+
+1.) Swapped out Rhystic Study for Monstrous Vortex. Largely since my mono blue artifacts deck just deserved my only copy, Maelstrom does not strictly synergies with Rhystic Study, and the Discover 5 is excellent card advantage. Plus I want to keep the deck strictly in High Bracket Three. I would slot out Gamble but thematically it fits well, and can grab anything. Only hang up I have is most cards with CMC five to lower are typically either ramp related or midgame threats. Thus my efforts will be to get higher value out of this Vortex. Karlach, Fury of Avernus type value. Lowering the CMC average is not a poor idea in general anyways.
+
+2.) Cemetery Prowler out for Delayed Fireball Blast. Basically just for the extra synergistic boardwipe, and to get through “Cold War” type situations where no one can connect.
+
+4.) Iymrith, Desert Doom out for Anzrag’s Rampage. Being that my other main deck is a mono blue Lady Octopus, Inspired Inventor artifact deck I now intimately understand the threat artifacts pose if left untouched.
+
+5.) Dour Port-Mage out for Combat Celebrant offers extra combats for a slight increase in CMC. Although we do lose an extra method of bouncing Maelstrom Wanderer we already have two utility lands to enable recasting him. Often Dour Mage just seems to sit there.
+
+6.) Moraug, Fury of Akoum out for Marang River Regent. Having already replaced Port-Mage for Combat Celebrant we will not lose out on extra combats, and I am particularly fond of creatures with extra utility. Unfortunately the 6 CMC slots were maxed out, and Marang just has extra value and versatility. Bounce opponents’ permanents or Wanderer for extra cascades! Never mind the added spell for necessary card draw.
+
+7.) Naga Fleshcrafter out for Nature’s Lore. Essentially I just felt Fleshcrafter was not doing much. Sure it had a nice effect once it died, but does that beat out extra ramp? Probably not. Although the extra ramp is certainly a worse cascade.
+
+8.) Defiler of Vigor out for Temporal Manipulation. Although an excellent card Defiler, often when out it just seemed to only be a beater, which gave a creature here & there a single +1/+1 counter. Frankly the deck just does not utilize counters enough to make the card worthwhile; conversely Temporal Manipulation will always pay off. One of the only frameworks for adding extra turn cards is cascade in my mind. Not sure why, but it seems the most convenient with the biggest payoff.
+
+9.) Avenger of Zendikar out for Vaultborn Tyrant. I’ll miss running Zendikar, an old school staple of commander, and although it will always be excellent it just gave me blockers generally. Rather than advancing the win. In spite of it being swapped out will simultaneously devalue Craterhoof Behemoth, to an extent at least, Vaultborn Tyrant is simply excellent. Decks need life gain, card advantage, and it sticking around even after death is simply delightful. Besides, I have still cast a Craterhoof on a board of Vaultborn’s using a Mirrorform, and the loss of Avenger was fine.
+
+10.) Hexing Squelcher out for Phantasmal Image. Ultimately I just never see enough counters to justify Hexing, and Phantasmal offers us extra copy effects when needed. Often way more useful, but if your LGS / pod has a lot of counters keep Hexing in, if not? Enjoy the Phantasmal.
+
+Potential Changes:
+
+1.) Unsure what to cut, but extra ramp seems appropriate. A fair criticism of the deck is that it does not have enough, but this is my strong pet deck. Exclusively with fun strong cards, pretty art, and an ol’ fashioned commander.
+
+2.) Perhaps an extra turn card. For fun. Karn’s Temporal Sundering ideally since it can bounce Wanderer for double doubled cascades! Being a six drop is tricky though. Playtesting slotting Fabricate out for Explosive Vegetation or the humble Wayfarer’s Bauble. Generally the deck just never lives or dies based on having certain artifacts. Sure The Great Henge or even Thran Dynamo is excellent, basically just extra ramp, but sinking at best five to seven mana for one seems mediocre. Clogged up potentially banger cascades too. Added atypical ramp would probably be the better addition, but extra turn cards are just so “cascade-y”.
+
+However if I decide to burn the money Jeska’s Will would go over that Fabricate. Would require swapping Consecrated Sphinx for Ancient Silver Dragon most likely though, in order to keep the deck in Bracket three, but alas that is a lot of coin. If however, you decide to purchase my deck list, perhaps make that change yourself!
+
+I’ll playtest and let you fine people know as I brainstorm, but largely this deck is nearly perfected for me. Art wise and card wise.
+
+P.S. On a final note, the sideboard are the dream upgrades, and cards I am considering adding of extra high power would be if adding another game changer (slotting Gamble out) it would probably be Jeska’s Will but also perhaps Ancient Tomb. However at a certain point I do not want to make the deck stronger than high B3. Not every deck needs endless upgrades, and I want to actually play it at my LGS without alienating myself any further.
+
+Anyways, enjoy cascading, and welcome to a secret society most feared, loathed, and yet terribly captivating for all.

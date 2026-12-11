@@ -1,0 +1,95 @@
+It seperates soul from body, yet somehow both become ascended
+
+Introduction
+Introduction
+Pros, Cons & Power Level
+Pros, Cons & Power Level
+✅ Pros
+
+This deck is fairly straightforward. Once in a while you'll have to decide how to sequence your dragons but for the most part, your turns will be short and simple.
+
+It has been built to function just fine without Miirym. Miirym is an amplifier if allowed to stick around, but the deck isn't dead without its commander. Just ramp and play dragons, it's that simple.
+
+❌ Cons
+
+This deck can make you archenemy even without casting Miirym, since it ramps incredibly fast and you'll likely start dropping dragons by turn 4 or possibly earlier.
+
+Not a whole lot of ways to stop combo decks outside of a few counterspells.
+
+☢️ Power Level
+
+This deck is high-power casual. It primarily wants to win by spamming massive dragons but it can also assemble a combo if the game is going too long and needs to end.
+
+Using WotC's Bracket System, this deck is a 3.
+
+Packages
+Packages
+Ramp (24)
+Birds of Paradise, Bloom Tender, Selvala, Heart of the Wilds, Sol Ring, Arcane Signet, Fellwar Stone, Carnelian Orb of Dragonkind, Cursed Mirror, Dragon's Hoard and The Great Henge all produce mana on their own.
+
+Shared Roots, Farseek, Nature's Lore, Into the North, Three Visits and Rampant Growth all get lands out of our deck and onto the field.
+
+Ganax, Astral Hunter, Smaug the Magnificent, Goldspan Dragon and Ancient Copper Dragon create treasure tokens that we can exchange for mana.
+
+Dragonlord's Servant, Goblin Anarchomancer, Sarkhan, Soul Aflame and Urza's Incubator reduce the cost of our spells.
+
+Removal & Interaction (23)
+Smaug the Magnificent, Dragon Tempest, Defiant Thundermaw, Glorybringer, Scourge of Valkas, Terror of the Peaks, Balefire Dragon and Drakuseth, Maw of Flames all deal burn damage to creatures.
+
+Parapet Thrasher can destroy artifacts.
+
+Steel Hellkite, Beast Within and Cyclonic Rift can get rid of permanents.
+
+Archdruid's Charm can act as removal for creatures, artifacts or enchantments.
+
+Transcendent Dragon, Chilling Screech, An Offer You Can't Refuse, Stubborn Denial, Swan Song, Negate, Mana Drain, Counterspell and Fierce Guardianship can all counter spells on the stack.
+
+Deflecting Swat can redirect a spell/ability on the stack.
+
+Essence Flux can be cast in response to removal targeting one of our creatures to fizzle the removal by blinking our creature.
+
+Card Draw & Card Advantage (12)
+Selvala, Heart of the Wilds, The Great Henge and Temur Ascendancy draw us a card whenever we play a creature that meets their requirements.
+
+Dragonborn Champion draws us a card whenever we deal 5 or more damage to an opponent from a single source.
+
+Iymrith, Desert Doom draws us a card when it deals combat damage to an opponent.
+
+Frostcliff Siege can draw us a card whenever we hit an opponent (due to how it's worded, only 1 card per opponent even if multiple creatures hit them, but any of them with double strike can grab us 2 cards off of one opponent).
+
+Firkraag, Cunning Instigator draws us a card when a goaded creature deals damage to an opponent.
+
+Dragon's Hoard can exchange a gold counter for card draw.
+
+Parapet Thrasher can impulse draw a card and let us play it for a limited time.
+
+Thundermane Dragon lets us cast certain spells off the top of our library.
+
+Fiery Islet and Waterlogged Grove can be sacrificed to draw a card.
+
+Combos
+Combos
+combo1
+Requirements:
+
+Cursed Mirror on the field as itself (not copying something else)
+
+Astral Dragon in hand and the mana available to cast it
+
+Steps:
+
+Cast Astral Dragon
+
+When it ETBs, have it create dragon token copies of Cursed Mirror.
+
+As those tokens enter, they have Cursed Mirror's text, so have them enter as copies of the original Astral Dragon.
+
+At this point, you can repeat steps 2 and 3 an infinite number of times. The result is an infinite number of 3/3 Dragons with Flying and Haste. Swing them at opponents to win the game.
+
+Notes:
+
+Cursed Mirror must not be a creature, since Astral Dragon can only make copies of NON-creature permanents. You can play Cursed Mirror on an earlier turn and do what you want with it, then it'll return to its normal self at end of turn, after which you can go for the Astral Dragon combo but just remember that Cursed Mirror must be just Cursed Mirror and not something else when you go for the combo.
+
+Maelstrom of the Spirit Dragon can tutor for Astral Dragon when you are ready to combo off.
+
+I deliberately limited the amount of tutors in the deck to make the deck a bit more fair in Bracket 3 but if you want to power it up, I would recommend Fabricate or Whir of Invention to be able to search for Cursed Mirror more consistently.

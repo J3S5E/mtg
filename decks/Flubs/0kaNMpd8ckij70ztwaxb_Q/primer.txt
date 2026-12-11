@@ -1,0 +1,46 @@
+Primer
+
+How does this budget Flubs operate? Go hellbent ASAP, look for a combo piece, and go burr. There are a couple things first to note about flubs:
+
+    You ideally want to go into your turn with an even amount of cards in your hand (0,2,4,etc.). This enables you to draw for turn and play lands/cast spells to eventually get down to 0 in hand after casting or playing a land and letting you draw with Flubs.
+    Flubs triggers on playing a land and casting a spell, not when a land enters (via fetch land and such) and before a spell resolves (I'm looking at you Frantic Search
+
+Generally speaking, the gameplan of this deck is to get Flubs out and go hellbent ASAP so you can start churning thru your deck and looking for combo pieces. General combo pieces include any of the following:
+
+For Infinite ETBs/Mana:
+
+    Any Kobold Crookshank Kobolds, Kobolds of Kher Keep, Rograkh, Son of Rohgahh
+    Cloud of Faeries
+    Shrieking Drake
+    Snap
+    Cloudstone Curio
+    Any land that produces 2+ mana. This would be bounce lands (like simic growth chamber) and/or enchanted lands with cards like Wild Growth, Fertile Ground, and Utopia Sprawl
+
+The combo can work in a couple of ways
+
+    With cloudstone curio in play, a 0 mana non-artifact creature in play and in hand, you can play the creature, bounce your 0 mana creature that was already in play, and repeat. This generates infinite ETBs and LTBs. With Flubs out and no cards in hand, you get into a loop where you can draw and discard your whole deck to the point where you find one of your payoffs.
+
+Payoffs include one of impact tremors outpost siege (naming dragons on ETB), or molten gatekeeper. At this point, you just infinitely ping your opponents to death.
+
+    Again with cloudstone curio in play, and a land producing 2+ mana, you can do a similar loop with any 0 mana non-artifact creature and shrieking drake or cloud of faeries. You will end up generating enough mana to at least pay for the creature that you need to in this loop. Eventually find a pay off and ping to death.
+
+    If you can't find a payoff for some reason, and after you generate infinite mana, you can start looping lightning bolt with eternal witness. Cast your eternal witness and bounce an any creature (since you have infinite mana), targeting bolt if its in your GY, get back your bolt and cast your bolt. Bolt goes to GY and now cast your other creature to bounce eternal witness back to hand. Cast timeless witness getting back your bolt and repeat. You might be worried that you'll draw your deck before this loop ends but that's why cards like underworld breach and blessed respite.
+
+    You can do a similar loop to #2 with snap and/or peregrine drake if you have lands that produce enough mana
+
+For infinite ping, sans-cloudstone curio:
+
+    Malcolm, Keen-Eyed Navigator + Glint-Horn Buccaneer
+
+    With this line, we will need both Malcolm and Glint-Horn out on the battlefield. Note that this combo will only work if you start it with at least 1 card in your hand and have access to 1R mana. You can attack with Glint-Horn, hold priority, and activate its ability. You will ping each opponent for 1 and generating three treasures and drawing three cards in the process. Continue to hold priority and re-activate its ability to burn the table to death. In case of drawing your library, remember you have access to blessed respite to use before you deck yourself.
+
+Other cards to note:
+
+    Endless One and Ugin's Conjurant act as both 0 mana creatures to draw thru your deck with Flubs out as well as potential creatures to play with cloudstone loops if you can net mana.
+    Wild Mongrel and Noose Constrictor are both free discard outlets to help ensure that you go into your turn with an even amount of cards in hand
+    Trophy Mage exclusively to search for Cloudstone Curio
+    Flashback cards like Faithless Looting, Strike it Rich, Memory's Journey, and Ancient Grudge that are good discard targets
+    Neoform and Eldritch Evolution to search for any creature that you might need for a combo
+    Grapeshot as another storm payoff
+    Underworld Breach is just pure value if you somehow get stuffed and allows you to buyback any key pieces that might be in your GY from previous turns
+    Song of Creation as another Flubs

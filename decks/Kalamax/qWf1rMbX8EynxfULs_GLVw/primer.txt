@@ -1,0 +1,30 @@
+Primer
+
+This budget version of Kalamax is casual to competitive, power level 6 and for less than $150 packs a serious punch. Kalamax is a combo power house and an enabler for infinite combos with his copy the first instant I cast on a turn effect. The primary way of winning is with infinite burn at my opponents with Ral, Storm Conduit or Soul's Fire with Kalamax and a Fork such as Reverberate. Kalamax with Chandra's Ignition can be another infinite burn wincon when it's copied by a Fork. Another way to win is by doing lethal Commander damage by attacking with an evasive Kalamax. A Fork can put infinite +1/+1 counters on Kalamax giving it infinite power, making it a lethal attacker when it has evasion from Shadow Rift, Leap, Charge Through, Might of the Meek, Fists of Flame or Kessig Wolf Run.
+Wincon Burn Combos
+
+    Kalamax + Reverberate/Twincast/Return the Favor/Expansion + copying an opponent's instant/sorcery or copying my sorcery + Ral, Storm Conduit = infinite damage to each opponent.
+    Kalamax + Reverberate/Twincast/Return the Favor/Expansion + copying an opponent's instant/sorcery or copying my sorcery + Soul's Fire = infinite damage to two opponents.
+    Kalamax + Chandra's Ignition + Reverberate/Twincast/Return the Favor/Expansion copying Ignition = infinite damage to each opponent.
+
+Soul's Fire is the best instant here if Kalamax has infinite power since each other effect that can make another copy of Fire is infinite damage to another opponent. By adding Twinning Staff/Errant, Street Artist/Veyran, Voice of Duality or Ral, Storm Conduit's -2 then Fire can target more opponents. Chandra's Ignition copied by a Fork can do infinite damage to each opponent. I cast Ignition first, holding priority I cast a Fork targeting Ignition. This starts the infinite copy spell loop of a Fork on the stack giving Kalamax infinite power. I resolve Ignitions from the stack last so they see Kalamax has infinite power.
+
+    Kalamax + Reverberate/Twincast/Return the Favor/Expansion + copying an opponent's instant/sorcery or copying my sorcery + Storm-Kiln Artist = infinite mana from treasures.
+    Hullbreaker Horror + Sol Ring + Astral Cornucopia = infinite mana from Cornucopia.
+
+With infinite mana Comet Storm can do infinite damage to each opponent. Capsize cast with buyback can bounce all my opponent's permanents plus lands. Sprout Swarm cast with buyback can create infinite Saps on an opponent's turn to then attack with them for lethal on my next turn. Reiterate cast with buyback can infinite copy another instant that can do damage to a player such as Lightning Bolt.
+Infinite Power Kalamax Combos
+
+    Kalamax + Reverberate/Twincast/Return the Favor/Expansion + copying an opponent's instant/sorcery or copying my sorcery = infinite power/toughness Kalamax.
+    Kalamax + Twinning Staff/Errant, Street Artist/Veyran, Voice of Duality + Narset's Reversal + copying an opponent's instant/sorcery or copying my sorcery = infinite power/toughness Kalamax.
+
+Instant Forks (Twincast) make so much value with tapped Kalamax. For as low as two mana I can end up resolving two copies of the instant or sorcery I copied from an opponent and put infinite +1/+1 counters on Kalamax using an instant Fork to copy itself on the stack an infinite amount of times. As long as a Fork is the first instant I cast during a turn it can be used with tapped Kalamax to copy another instant or sorcery either cast by an opponent or a sorcery cast by me to make an infinite copy spell loop.
+
+How this works is the original Fork doesn't resolve from the stack until the end.
+
+    The copy of the Fork from Kalamax resolves first and copies the original Fork that's still on the stack.
+    This makes the copy spell loop since the original Fork on the stack is constantly copied by the copy of the Fork.
+    The loop ends when I target a different spell with the Fork copy and I resolve the original Fork.
+    When copying an opponent's spell with a Fork then I can resolve two copies of the spell I copied. If I'm copying my own sorcery then I can resolve three copies of that spell.
+
+Because of the "return to owner's hand" effect of Narset's Reversal it can't by itself make an infinite copy spell loop like the other Forks can with just tapped Kalamax. By itself it can't put infinite +1/+1 counters on tapped Kalamax or be used with Ral, Storm Conduit as an infinite burn wincon. It doesn't work because the original Reversal doesn't stay on the stack to be copied. When the Kalamax copy of Reversal resolves it returns original Reversal back to my hand which means original Reversal leaves the stack. The copy of Reversal doesn't have the original Reversal on the stack to copy which with other Forks is what makes the infinite copy spell loop. Reversal + Kalamax can be make an infinite copy spell loop with another source copying a copy of Reversal such as Twinning Staff, Veyran, Voice of Duality or Errant, Street Artist by an opponent casting an instant/sorcery or I cast a sorcery first. To infinite combo I must copy a copy of Reversal on the stack, not original Reversal because it will be returned to my hand, but any copies of Reversal don't leave the stack when original Reversal leaves.

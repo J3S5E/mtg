@@ -1,0 +1,138 @@
+Primer
+
+...They see me wheelin, they hatin...
+
+See full guide: https://epicedh.com/xyris-the-writhing-storm-a-wheels-guide-for-edh/ .
+
+Welcome to Xyris, The Writhing Storm, aka Snekusar.
+
+Please note that our playgroup has banned Sol Ring, Mana Crypt, Mana Vault and Ancient Tomb, and most tutors. So you will not find these in my decklist.
+Xyris, the Writhing Storm – Temur Wheels
+Overview
+
+This deck is built around one of the most explosive commanders in Temur:
+
+Xyris, the Writhing Storm
+
+At its core, the deck combines three powerful strategies:
+
+    Wheels
+    Token generation
+    Burn-based token payoffs
+
+Every time opponents draw cards, Xyris creates an army of Snake tokens. Wheels turn those draws into dozens of creatures at once, and those creatures are then converted into damage through powerful payoff cards.
+
+Unlike many Xyris lists that focus exclusively on wheel combos, this build plays a highly interactive Temur game. The deck can pressure opponents with tokens, grind through value engines, and protect key turns with an extensive suite of interaction.
+
+The game plan is simple:
+
+    Resolve Xyris.
+    Make opponents draw cards.
+    Create a massive Snake army.
+    Convert those tokens into damage.
+    Finish the table in a single explosive turn.
+
+Core Game Plan
+Wheels
+
+Wheels are the engine that powers the entire deck.
+
+Every card opponents draw beyond their normal draw step creates another Snake. A single wheel often produces fifteen to twenty-one tokens, while multiple wheels in the same turn can generate lethal board states immediately.
+
+Key wheel effects include:
+
+    Wheel of Fortune
+    Windfall
+    Echo of Eons
+    Reforge the Soul
+    Time Spiral
+    Winds of Change
+    Whirlpool Warrior
+    Jace's Archivist
+
+A resolved Xyris followed by a wheel is often enough to put the deck firmly in control of the game.
+Token Payoffs
+
+Making Snakes is only half the equation.
+
+The deck is designed to convert tokens directly into damage, allowing wins without ever entering combat.
+
+The primary payoff package includes:
+
+    Purphoros, God of the Forge
+    Impact Tremors
+    Agate Instigator
+    Goblin Bombardment
+    Throne of the God-Pharaoh
+
+Most victories happen because every Snake effectively becomes damage.
+
+A single wheel with Purphoros on the battlefield can remove enormous chunks of life totals, while multiple wheel effects often end the game outright.
+
+Combat-based finishers provide additional pressure through:
+
+    Shared Animosity
+    Coat of Arms
+
+Card Draw
+
+While wheels are the primary engine, the deck also plays numerous traditional draw sources to maintain consistency.
+
+Key card advantage pieces include:
+
+    Rhystic Study
+    Mystic Remora
+    Sylvan Library
+    Kindred Discovery
+    Scrawling Crawler
+
+These engines ensure the deck can continue functioning even when Xyris is unavailable or the table is prepared for wheel effects.
+Temur Interaction
+
+One of the deck's biggest strengths is its ability to play an interactive game while threatening explosive turns.
+
+Rather than racing opponents, the deck frequently protects its setup and disrupts key opposing plays before committing to a wheel turn.
+
+The interaction suite includes:
+
+    Mana Drain
+    Swan Song
+    An Offer You Can't Refuse
+    Deflecting Swat
+    Pyroblast
+    Cyclonic Rift
+    Chaos Warp
+    Pongify
+    Heroic Intervention
+    March of Swirling Mist
+
+This allows the deck to force through critical wheel turns while preventing opponents from executing their own game plans.
+Mana and Explosive Turns
+
+The deck accelerates aggressively to deploy Xyris early and chain multiple spells in a single turn.
+
+Key ramp pieces include:
+
+    Birds of Paradise
+    Bloom Tender
+    Llanowar Elves
+    Fyndhorn Elves
+    Burgeoning
+    Exploration
+    Cryptolith Rite
+    Phyrexian Altar
+
+Once a large number of Snakes are in play, mana becomes effectively unlimited and wheel chains become easy to assemble.
+Playing the Deck
+
+The biggest mistake Xyris pilots make is wheeling too early.
+
+A wheel without Xyris is usually just card selection.
+
+A wheel with Xyris is often a win condition.
+
+Be patient. Develop mana. Protect your commander. Hold interaction. Wait for the window where opponents are tapped out or shields are down.
+
+Once Xyris sticks, a single wheel can create an overwhelming board state. Multiple wheels frequently generate enough tokens and damage triggers to eliminate the entire table immediately.
+
+Think of the deck as a Temur control deck that happens to win with wheels. Survive the early game, leverage interaction to protect your key turns, then turn card draw into an avalanche of Snakes and damage.

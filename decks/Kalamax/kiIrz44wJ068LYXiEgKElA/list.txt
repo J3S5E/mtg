@@ -1,0 +1,93 @@
+1 Abrade
+1 Arcane Signet
+1 Archmage Emeritus
+1 Aria of Flame
+1 Arid Mesa
+1 Baral, Chief of Compliance
+1 Beast Within
+1 Birds of Paradise
+1 Bloodstained Mire
+1 Boseiju, Who Shelters All
+1 Brass's Bounty
+1 Breeding Pool
+1 Carpet of Flowers
+1 Cavern of Souls
+1 Chandra's Ignition
+1 Chord of Calling
+1 Command Tower
+1 Commit/Memory
+1 Crop Rotation
+1 Deflecting Swat
+1 Delay
+1 Deliberate
+1 Dig Through Time
+1 Dockside Extortionist
+1 Eternal Witness
+1 Expansion/Explosion
+1 Fierce Guardianship
+1 Flooded Strand
+1 Flusterstorm
+5 Forest
+1 Frantic Search
+1 Growth Spiral
+1 Harrow
+1 Holdout Settlement
+1 Hyrax Tower Scout
+1 Impulse
+1 Invoke Calamity
+4 Island
+1 Ketria Triome
+1 Kiki-Jiki, Mirror Breaker
+1 Lore Drakkis
+1 Managorger Hydra
+1 Manamorphose
+1 Misty Rainforest
+1 Mizzix's Mastery
+1 Mystical Tutor
+1 Nature's Claim
+1 Nexus of Fate
+1 Noxious Revival
+1 Pact of Negation
+1 Primal Amulet
+1 Prismatic Vista
+1 Pyroblast
+1 Ral, Storm Conduit
+1 Rampant Growth
+1 Reality Shift
+1 Reiterate
+1 Reliquary Tower
+1 Return of the Wildspeaker
+1 Reverberate
+1 Road/Ruin
+1 Runic Armasaur
+1 Scalding Tarn
+1 Scavenger Grounds
+1 Shivan Reef
+1 Simic Signet
+1 Snap
+2 Snow-Covered Mountain
+1 Sol Ring
+1 Soul's Fire
+1 Springleaf Drum
+1 Steam Vents
+1 Stomping Ground
+1 Storm-Kiln Artist
+1 Survivors' Encampment
+1 Swan Song
+1 Sylvan Library
+1 Talisman of Creativity
+1 Talisman of Curiosity
+1 Three Visits
+1 Thrill of Possibility
+1 Training Center
+1 Twincast
+1 Verdant Catacombs
+1 Vexing Shusher
+1 Veyran, Voice of Duality
+1 Wavebreak Hippocamp
+1 Wilderness Reclamation
+1 Windswept Heath
+1 Wooded Foothills
+1 Yavimaya Coast
+
+1 Kalamax, the Stormsire

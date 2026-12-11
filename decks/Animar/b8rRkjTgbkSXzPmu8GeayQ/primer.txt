@@ -1,0 +1,453 @@
+Primer
+Super Animar Galaxy
+
+🌌 Introduction to The Ozolith
+
+🌌 The Ozolith — The Living Lattice of the Galaxy
+
+Role: Galaxy Core / Universal Memory Nexus
+
+    The Ozolith is no ordinary landmark — it is the galaxy. Just as we speak of the Milky Way or Andromeda, so too do travelers name this vast star-clustered system: The Ozolith Galaxy. Its crystalline lattice is strung through the void like the nervous system of a living god, threading every world, moon, and drifting shard into a single, breathing whole.
+
+    The Ozolith remembers everything. Every battle, every creation, every shattering loss leaves its echo in the Lattice, etched in lines of cosmic glass. When a champion falls, their strength does not fade — it flows back into the Ozolith’s veins, stored until the galaxy decides where it must be given again. The worlds call this the Cycle of Return, and it is the reason the galaxy never sleeps.
+
+    Civilizations have tried to chart the Ozolith’s full reach. None have succeeded. Sailors speak of “memory storms” — glimmers of long-dead planets replaying in the black like phantom auroras. Scholars debate whether the Ozolith is a machine, a lifeform, or some fusion of the two. And in the center, where its crystal roots knot into a single burning core, it is said to hum with the total memory of the universe… though none living have stood before it and returned unchanged.
+
+Reality Check:
+The Ozolith is the heart of this deck and the thematic heart of the galaxy. Just as it hoards +1/+1 counters in the game, in-lore it hoards the essence of its champions. When something leaves the battlefield, the Ozolith ensures that its growth, power, and history are not lost — they are reassigned to the next threat.
+In play, that means removal from your opponents isn’t the end; it’s a transfer of strength. The Ozolith turns attrition into acceleration, and once it starts feeding a creature with evasion, trample, or recursion, that momentum can spiral into inevitability.
+
+This is where the tour begins — every planet, every moon, every cosmic event you’ll encounter is bound to the Ozolith’s web. This living lattice is the reason the galaxy feels like a single, breathing organism.
+✨ The Sprytes — Children of the Ozolith
+
+    Born of the Ozolith’s lattice, Sprytes are motes of living potential — small, expressive beings that drift through the galaxy like curious stars. Each Spryte is the echo of strength once spent: a counter given shape, a fragment of memory waiting to be claimed again.
+
+    To the worlds they visit, Sprytes are both mascots and guardians. They flit around Animar and his companions, glowing with joy when they alight on a new host, stacking together in shimmering swarms until a single creature towers with borrowed might. Some civilizations whisper that Sprytes are the galaxy’s true language — the Ozolith’s way of laughing, of crying, of cheering on its children.
+
+📜 Field Guide to the Ozolith Galaxy
+
+    Excerpt from the Celestial Cartographer’s notes, archived within the Lattice
+
+    🌍 Planets — Central value engines and synergy hubs. These are the anchor worlds where growth is cultivated and from which the galaxy’s strongest effects radiate. Many have multiple moons in orbit that support their unique strengths.
+    🌙 Moons — Specialized utility satellites. These orbit a specific planet, each providing a narrower but potent function — tutors, tech pieces, draw engines, or ramp — in harmony with their host world.
+    🌀 Warps — Manipulation effects that bend the flow of the match. These are the shortcuts, slingshots, and reconfigurers of the galaxy.
+    👑 Boss Worlds — The galaxy’s apex threats. Entering their orbit is to invite destruction; these high-impact finishers can end games or seize decisive control.
+    ☄️ Cosmic Events — Galaxy-shaking occurrences. They are one-shot board resets or massive swings that rewrite the state of play in a single flash.
+
+From here, your journey will move from world to world, learning their quirks, their orbits, and the strange moons that circle them. Every piece of the system is part of the same breathing whole — and every piece belongs to the Ozolith.
+🌍 Bio-climb Spire
+🌍 Simic Ascendancy
+
+🌍 Simic Ascendancy — Bio-Climb Spire
+
+Role: Planet / Counter Engine & Win Condition
+
+    The Spire stretches into the cosmos, each rung a living lattice of biomagic. Climb high enough, and the stars themselves will kneel.
+
+    Reality Check:
+    Simic Ascendancy turns every +1/+1 counter into progress toward a sudden, game-ending flourish. It rewards explosive growth engines with inevitability, making it a constant threat opponents must respect.
+
+🌙 Mockingbird
+
+🌙 Mockingbird — Imitation Moon
+
+Role: Moon / Adaptive Echo
+
+    A feathered orb drifts in silence, its plumage shimmering with every echo. It does not invent — it remembers, reshaping what it hears into something eerily familiar.
+
+    Reality Check:
+    Mockingbird thrives on replication. By reflecting what others bring forth, it offers flexibility and surprise, allowing you to double down on synergy pieces or steal momentum with a perfectly timed copy. In a system where precision is everything, its mimicry can become mastery.
+
+🌙 Phyrexian Metamorph
+
+🌙 Phyrexian Metamorph — Reflection Moon
+
+Role: Moon / Shape-Thief
+
+    A silvery moon ripples like liquid mercury, its surface birthing shapes that are not its own. Beasts, engines, and monuments alike emerge from its sheen — all faithful, all uncanny.
+
+    Reality Check:
+    Phyrexian Metamorph is Animar’s perfect counterfeit. Whether duplicating a relentless creature or a vital artifact, it bends identity itself into utility. In practice, it’s not just a copy — it’s a way of flexing your best piece twice, or stealing the sharpest blade your opponent brought to the field.
+
+🌍 Celestial Basin
+🌍 Kami of Whispered Hopes
+
+🌍 Kami of Whispered Hopes — Celestial Basin
+
+Role: Planet / Counter Engine & Mana Nexus
+
+        Seas flow skyward, and from their surface a stag of living water rises, antlers casting star-spray across the void. Where its hooves touch, tidepools kindle with light—whispers made current.
+
+        Reality Check:
+        Kami of Whispered Hopes turns each +1/+1 counter into momentum and mana, letting Animar chain creatures while growing larger mid-cast. Fed by engines like Hardened Scales/Branching Evolution and banked by the Ozoliths, the planet snowballs quickly—accelerating threats while quietly setting up an inevitable finish.
+
+🌙 Farseek
+
+🌙 Farseek — Pathfinder Moon
+
+Role: Moon / Ramp & Fixing
+
+    A crescent ridge rises from the surface, carving a river of starlight that spirals downward like a map. To follow its current is to find the world you seek.
+
+    Reality Check:
+    Farseek smooths Animar’s early turns by fixing colors with precision. Its river-path guarantees access to key lands, ensuring your mana base never stalls the climb.
+
+🌙 Imperial Recruiter
+
+🌙 Imperial Recruiter — Envoy Moon
+
+Role: Moon / Specialist Summoner
+
+    Twin moons of ivory and marble, joined by a bridge draped in crimson streamers. To cross is to be chosen — the envoy always delivers the exact ally you need.
+
+    Reality Check:
+    Imperial Recruiter still plays its role as Animar’s specialist summoner. Whether you need protection, a combo enabler, or a value engine, it bridges the gap by fetching precisely the right ally, making it one of the most reliable tutors in the constellation.
+
+🌙 Kodama of the West Tree
+
+🌙 Kodama of the West Tree — Pathseeder Moon
+
+Role: Moon / Land-Ramping Combat Enabler
+
+    Pathseeder Moon drifts through the void, showering the stars with living rain. Beneath its guardian tree, seeded paths unfurl toward distant horizons.
+
+    Reality Check:
+    Kodama of the West Tree channels Animar’s modified creatures into exploration and abundance. Each attack sows lands into play, ensuring that pressure on the battlefield doubles as acceleration for the empire’s growth.
+
+🌍 Fractal Bloomrealm
+🌍 Branching Evolution
+
+🌍 Branching Evolution — Fractal Bloomrealm
+
+Role: Planet / Counter Multiplier Nexus
+
+    Two crystal worlds, bound as one — green light entwined with violet flame. Their growth is never singular: each spark finds its twin, each tower a reflection, until the whole sky gleams with echoed life.
+
+    Reality Check:
+    This isn’t just growth — it’s exponential growth. Branching Evolution warps the math at the table, turning harmless plays into lethal threats in just a turn or two. Opponents who don’t answer it immediately are already behind.
+
+🌙 Beast Whisperer
+
+🌙 Beast Whisperer — Lionheart Moon
+
+Role: Moon / Keeper of Wild Voices
+
+    A cosmic lion cradles a living world in its paws, its mane a crown of forests, its breath carrying the voices of every beast across the stars.
+
+    Reality Check:
+    Beast Whisperer ensures every new creature you summon adds fresh wisdom to your hand. In Animar’s engine, where creatures flow endlessly, this moon roars with relentless card advantage, making sure the story never runs dry.
+
+🌙 Fauna Shaman
+
+🌙 Fauna Shaman — Autumnheart Moon
+
+Role: Moon / Creature Tutor
+
+    Beneath fiery leaves and roots that pulse with life, the Autumnheart burns eternal. Here, spirits of beasts gather to whisper secrets of kinship and survival.
+
+    Reality Check:
+    Fauna Shaman lets you trade what you have for what you need. In Animar’s ecosystem, this means converting spare creatures into the exact ally required — whether it’s a combo piece, a safeguard, or a closer. The effect keeps your board state adaptive and your gameplan humming.
+
+🌍 Orbital Nexus
+🌍 Sphere Grid
+
+🌍 Sphere Grid — Orbital Nexus
+
+Role: Planet / Counter Distribution Hub
+
+    A colossal lattice of energy rings drifts in slow rotation, channeling cosmic currents into every allied world in reach.
+
+    Reality Check:
+    Sphere Grid spreads +1/+1 counters with surgical precision, letting you push power where it matters most. It transforms scattered growth into a unified, overwhelming front.
+
+🌙 Starwinder
+
+🌙 Starwinder — Spiralback Moon
+
+Role: Moon / Counter Utility & Scaling
+
+    A celestial leviathan drifts through the void, forests rooted on its back, waterfalls tumbling into starlight. Its spirals pulse with cosmic rhythm, binding growth to the song of the stars.
+
+    Reality Check:
+    Starwinder snowballs Animar’s combat step into card advantage. Every hit with your scaled-up creatures pays you back in fresh gas — and when Animar is dropping oversized threats cheaply, that can quickly draw half your deck in one turn. Left unchecked, this moon turns aggression into inevitability.
+
+🌙 Solemn Simulacrum
+
+🌙 Solemn Simulacrum — Caretaker Moon
+
+Role: Moon / Journey’s Gift
+
+    A hollow sentinel, rusted and quiet, yet still tending life that clings to its frame. Where it steps, roots follow. When it falls, wisdom blooms.
+
+    Reality Check:
+    Solemn Simulacrum ramps your mana when it arrives and refills your hand when it leaves. In Animar, that makes it one of the cleanest two-for-ones in the entire constellation — steady value whether it stays, fights, or falls.
+
+🌍 Pricklesand Expanse
+🌍 Bristly Bill, Spine Sower
+
+🌍 Bristly Bill, Spine Sower — Pricklesand Expanse
+
+Role: Planet / Bloom Nexus
+
+    A hardy desert world where cactus towers swell with hidden waters. Every thorn births another bloom, until the sands themselves hum with life.
+
+    Reality Check:
+    Bristly Bill, Spine Sower thrives on multiplication. Bristly Bill ensures every counter placed on a creature yields more, accelerating Animar’s engines of growth. Even the smallest sprouts can erupt into formidable threats under Bill’s prickly care.
+
+🌙 Rampant Growth
+
+🌙 Rampant Growth — Overgrowth Array
+
+Role: Moon / Signal Seeder
+
+    Once a beacon of cold calculation, this abandoned relay dish has been swallowed by root and vine. Now it broadcasts only one message: growth.
+
+    Reality Check:
+    Rampant Growth is classic ramp distilled — a cheap, reliable way to fetch basics and set Animar ahead on mana. In this deck, every early green pip accelerates the counter engine and widens your color access, smoothing the climb into bigger plays.
+
+🌙 Vizier of the Menagerie
+
+🌙 Vizier of the Menagerie — Bestiary Moon
+
+Role: Moon / Menagerie Oracle
+
+    On this moon, the world itself reads like a book. Its pages are written in living beasts, each turning to reveal what comes next in creation’s endless chronicle.
+
+    Reality Check:
+    Vizier of the Menagerie pulls back the fog of chance by letting you cast creatures directly from the top of your deck. For Animar, that means the creature chain never runs dry — every flip of the page is another step forward.
+
+🌍 Shellscape Prime
+🌍 Hardened Scales
+
+🌍 Hardened Scales — Shellscape Prime
+
+Role: Planet / Counter Multiplier
+
+    The Prime Shell is no mere relic — it is the planet itself, plated in ridges and spines that deflect harm and magnify life within. In its shadow, creatures grow not cautiously, but monstrously.
+
+    Reality Check:
+    Hardened Scales is the ultimate amplifier. Each +1/+1 counter you place is echoed by another, making every investment in Animar’s growth worth double. From hatchlings to titans, everything emerging here comes out tougher, sharper, and ready to spiral out of control.
+
+🌙 Exocrine
+
+🌙 Exocrine — Barrage Moon
+
+Role: Moon / Burst Damage Enabler
+
+    A colossal half-shell cracked open to reveal coral organs, each one a living cannon that bellows fire into the void. When Barrage Moon drifts into orbit, the sky itself becomes a battlefield.
+
+    Reality Check:
+    Exocrine translates Animar’s momentum into raw offense. By cashing in on your built-up resources, it delivers sudden, wide-reaching damage — wiping obstacles or punishing opponents the instant it arrives. It’s both a finisher and a threat you can’t ignore.board control.
+
+🌙 Guardian Project
+
+🌙 Guardian Project — Biodome Moon
+
+Role: Moon / Cataloguer of Life
+
+    Orbiting with endless curiosity, this dome of glass and vine records each creature’s arrival in shimmering leaf-script.
+
+    Reality Check:
+    Guardian Project ensures that every unique creature pays you back in cards. With Animar casting a parade of different bodies, it’s a constant source of momentum.
+
+🌍 Symbiont Expanse
+🌍 Terrasymbiosis
+
+🌍 Terrasymbiosis — Symbiont Expanse
+
+Role: Planet / Card Advantage Bastion
+
+    Vast fungal plains breathe in tandem with their canopy above. Every pulse of growth carries a thought, and every thought blossoms into memory.
+
+    Reality Check:
+    Terrasymbiosis turns counter placement into raw card advantage — once per turn, but across all turns. In Animar, that means steady, repeatable fuel: drop your hydras, buff your engines, and draw your way through the stars.
+
+🌙 Evolution Witness
+
+🌙 Evolution Witness — Archivist Moon
+
+Role: Moon / Relic Restorer
+
+    Half pearl, half prism — the Archivist Moon remembers everything. Its crystalline heart preserves each shift of form, a memory vault where past and future grow inseparably together.
+
+    Reality Check:
+    Evolution Witness retrieves the best tools and threats you’ve already played, letting your greatest hits take the stage again. Perfect for rebuilding after a board wipe or pressing a lead.
+
+🌙 Sicarian Infiltrator
+
+🌙 Sicarian Infiltrator — Phantom Moon
+
+Role: Moon / Silent Assembly
+
+    On the stage of the Shadow Theatre, every silhouette is a trick, every figure a reflection. Yet from the curtain’s glow, real allies step forward to join the act.
+
+    Reality Check:
+    Sicarian Infiltrator doesn’t just cantrip — it multiplies. Each entrance draws you deeper into your deck while leaving behind a body, or two, or more, depending on how much you invest. And here’s the kicker: Animar’s cost reduction applies to alternative costs like Squad, meaning each extra copy becomes absurdly cheap. That makes this moon a scaling engine of card flow, bodies to reduce Animar further, and fodder for combos. Quiet, flexible, and never a wasted slot.
+
+🌍 Verdant Apex
+🌍 Defiler of Vigor
+
+🌍 Defiler of Vigor — Verdant Apex
+
+Role: Planet / Growth Nexus
+
+    A living world coiled in endless vines, crowned by a radiant bloom. Each pulse of green life here ripples outward, forcing the cosmos itself to keep pace with its hunger to expand.
+
+    Reality Check:
+    Defiler of Vigor rewards every green spell with an eruption of power. In Animar’s orbit, that means the smallest seed can bloom into a crushing advance in just a turn or two.
+
+🌙 Cloudstone Curio
+
+🌙 Cloudstone Curio — Echo Moon
+
+Role: Moon / Replay & Re-route Engine
+
+    Gleaming in the dark, this faceted sphere scatters every spark of life into radiant echoes — each action reflected and returned anew.
+
+    Reality Check:
+    Cloudstone Curio is one of Animar’s most degenerate toys. By bouncing and replaying creatures, it resets ETB triggers, recharges counter placement, and loops engines that shouldn’t loop. In practice, that means a single cast can spiral into a cascade of card draw, ramp, or counters, compounding until your board looks unfairly infinite.
+
+🌙 Three Visits
+
+🌙 Three Visits — Diplomatic Moon
+
+Role: Moon / Premium Land Access
+
+    One of countless arboreal embassies, each convened under a different sky — where beasts, spirits, and envoys gather in trios to forge living pacts with the lands beyond.
+
+    Reality Check:
+    Three Visits is one of green’s most efficient tutors, dropping an untapped dual right where you need it. Fast, flexible fixing like this ensures Animar’s acceleration always hits its stride on time.
+
+🌍 Wildbeat Drums
+🌍 Rhythm of the Wild
+
+🌍 Rhythm of the Wild — Wildbeat Drums
+
+Role: Planet / Haste & Growth Catalyst
+
+    The Wildworld Drums beat in every heart that touches this land, urging new life to rise faster, stronger, and unbound by chains.
+
+    Reality Check:
+    Rhythm of the Wild supercharges Animar’s chain: every creature enters ready to swing or arrives with an extra counter. Whether you’re pushing for immediate pressure or stacking growth for later turns, this accelerant keeps the deck surging forward without pause.
+
+🌙 Allosaurus Shepherd
+
+🌙 Allosaurus Shepherd — Dino Moon
+
+Role: Moon / Green Protection & Scaling
+
+    On this moon, the canopy quakes with the steps of thunder-lizards. Spells of other colors break like twigs beneath their roars, leaving only green to thrive.
+
+    Reality Check:
+    Allosaurus Shepherd makes every green spell uncounterable — a huge shield for Animar’s most important engines. And when the game runs long, it transforms your board into a herd of massive dinosaurs, ending things in spectacular prehistoric fashion.
+
+🌙 Temur Sabertooth
+
+🌙 Temur Sabertooth — Guardian Moon
+
+Role: Moon / Bounce Protection & ETB Recycling
+
+    What seems like a colossal sabertooth draped over the canopy is no beast at all, but a living mask of flora and fauna. Together they’ve adapted to mimic a predator’s form, warding away threats while sheltering the true life beneath their branches.
+
+    Reality Check:
+    Temur Sabertooth shields your engines by bouncing them out of danger, while also looping ETB creatures for added value. Animar’s cost reduction applies here too — letting you recycle creatures at a discount while keeping the board both safe and productive.
+
+🌍 Witchworld Crucible
+🌍 Agatha's Soul Cauldron
+
+🌍 Agatha's Soul Cauldron — Witchworld Crucible
+
+Role: Planet / Arcane Engine
+
+    A cracked cauldron-world adrift in the void, its surface veined with fungus and ivy, forever simmering with emerald fumes. To drift too near is to hear forgotten incantations carried on the vapors — spells bubbling back up from the lattice itself.
+
+    Reality Check:
+    Here, power never dies — it ferments. Agatha's Soul Cauldron binds the essence of the fallen into new forms, gifting Animar’s creatures strange talents and alien skills long after their origin has passed. It is a forge of memory and mutation, where each inheritance is stirred back into the endless brew.
+
+🌙 Biophagus
+
+🌙 Biophagus — Gene-Forge Moon
+
+Role: Moon / Counter Acceleration
+
+    A seething orb of vats and spores, its surface bubbles with experiments in perpetual motion. Life here doesn’t wait to evolve — it is rewritten the instant it arrives.
+
+    Reality Check:
+    Biophagus accelerates Animar’s strategy from the opening turns. It filters mana directly into creature deployment and jump-starts growth by adding counters the moment new allies arrive. From turn one, it ensures the engines are not just running — they’re already mutating forward.
+
+🌙 Gyre Sage
+
+🌙 Gyre Sage — Verdant Gyre
+
+Role: Moon / Counter Growth & Mana Nexus
+
+    A living spiral of vines twisting toward the void, each turn drawing deeper from unseen roots. The gyre hums with life, its growth unending, its promise infinite.
+
+    Reality Check:
+    Verdant Gyre converts growth into fuel, turning +1/+1 counters into bursts of green mana. In Animar, it doesn’t just scale — it compounds, pushing out bigger and bigger threats as the spiral tightens.
+
+🌙 Incubation Druid
+
+🌙 Incubation Druid — Germination Moon
+
+Role: Moon / Scaling Ramp
+
+    Tangled with glowing pods, this moon swells with unspent vitality. Its vines clutch radiant seeds that ripen into bursts of mana, feeding growth with each passing orbit.
+
+    Reality Check:
+    Incubation Druid ramps early, then blossoms into a major mana source once counters land, perfectly syncing with Animar’s counter-focused growth patterns.
+
+📜 Commander Deck Collection
+⚔️ Singleton Meta Project
+
+Singleton Meta Project is a 10 deck project where there is only a single copy of any non-land amongst the 10 decks. All decks in the meta are balanced against one another. Part of the fun and challenge in the deck building for this project is finding the cards that each deck needs more than the other nine decks, which explains some obscure and suboptimal card selection.
+
+🔸 Alela, Enchanting Artifice
+🔸 [Primer] Sedris vs. Nekusar
+🔸 [Primer] PROSSHDAQ
+🔸 [Primer] Gishath, Enraged Avatar
+🔸 [Primer] Tuvasa the Sunlit Bantchantress
+🔹 [Primer] Thalia and the Hate Monsters
+🔹 [Primer] Narset, Team Tokens GO!
+🔹 [Primer] Yarok, Land-Horroricon
+🔹 Isshin, Dual Symphony
+🔹 [Primer] Super Animar Galaxy
+⚔️ Mystic Paragon Chronicles
+
+Crafted with the precision, creativity and passion of the Magic Playtest Community, my Magic: The Gathering Commander collection showcases a diverse array of strategies and artistic flavor. Each deck is created using user created art for Commander that I've always been interested in making. Utilizing intricate combos, or thematic tribes, and boundless power.
+
+    Book 01: Wilhelt, Blightlord's Conquest
+    Book 02: Yuriko, Shrouded Fury
+    Book 03: Raggadragga, Bloodstorm Vanguard
+    Book 04: Vorel, Genesis Protocol
+    Book 05: Lathril, Sylvanblade Conclave
+    Book 06: Yurlok, Old Flames Renewed
+    Book 07: Arcades, The Wall Whisperer's Strategy
+    Book 08: Narset, Timeless Convergence
+    Book 09: The First Sliver, Maelstrom Legion
+    Book 10: Zhulodok, Void of Corruption
+    Book 11: Galadriel, Lightbearer's Legacy
+    Book 12: Voja, Conclave Restored
+
+    Fable 1: Ivy, Mutant Mischief
+    Fable 2: Post, Circles of Mystic Influence
+    Fable 3: Edgar Markov, Efficient Embrace
+    Fable 4: Me, Eternal Observer
+    Fable 5: Miirym, Double Dragon Duplication
+    Fable 6: Baylen, Heir of Hares
+
+    Saga 1: The Ur-Dragon, Dominion of Roaring Wings
+
+⚔️ Other Decks
+
+    [Primer] General Tazri: Tribal Food Chain
+    Atraxa, Proliferation Obliteration
+    SDDQ: Sefris' Dungeons Done Quick
+    Rin and Seri, In-doggo-rable
+    Adventure Time: Forgotten Realms
+    Kaalia of the Bash
+    Zurgo Equipmentsmash
+    Mogis, God of Punishment
+    Belbe, Corrupt Cost-Cutting
+    Minn, Illusiony Wilyist
+    Oops! All the Jace's

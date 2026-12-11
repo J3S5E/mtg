@@ -1,0 +1,532 @@
+Primer
+Why Anthems?
+
+Anthems vs Wheels
+
+Why? Because it's a new and unique take on this commander. When I began iterating on this deck, there were no other Xyris decks tagged on EDHRec with "anthem." Even now there's very few.
+
+Nearly every other Xyris deck falls into one of three categories: the first 2 lean heavily into wheels or group-hug effects, and just play out as a version of Nekusar, the Mindrazer. The other build is the super-budget pump spells plan that imitates a slower Sergeant John Benton. Now, I'm not going to say those versions of the deck are bad, in fact, some Xyris-wheel decks have put up decent results in cEDH.
+
+But, allow me sell you on anthems instead:
+
+    Anthems make Xyris larger
+    Xyris is larger --> You deal more damage with Xyris
+    You deal more damage with Xyris --> You draw more cards off Xyris
+    You draw more cards off Xyris --> You make more snakes off Xyris that are also larger from the anthems
+
+It's a positive feedback loop. They're like equipment that are attached to all of our creatures simultaneously. This deck can blend and pivot between Voltron and Go-wide token swarm when needed. It builds tension on the board, hearkening back to battlecruiser commander of 10+ years ago.
+
+Quick example to demonstrate the power of anthems:
+
+    Xyris attacks with no anthems --> Deal 3 damage --> Draw 3 cards --> Make 3x 1/1 snakes.
+        Total creature mass on board = 6 power, 8 toughness
+    Xyris attacks with Patchwork Banner --> Deal 4 damage --> Draw 4 cards --> Make 4x 2/2 snakes.
+        Total creature mass on board = 12 power, 14 toughness
+    Xyris attacks with Obelisk of Urd --> Deal 5 damage --> Draw 5 cards --> Make 5x 3/3 snakes.
+        Total creature mass on board = 20 power, 22 toughness
+    Xyris attacks with Banner of Kinship --> Ignore the math for now, you probably won the game.
+
+I do recommend playing this deck with 4 physical snake tokens to represent different states: tapped/untapped/attacking/summoning sick. As well as a whiteboard token to keep track of the power & toughness of both Xyris and the snake tokens. It's easier to adjust with a dry-erase marker than recount all the +1/+0, +2/+0, +1/+1, +2/+2 effects that are stacked up differently amongst our board.
+Game Plan & Mulligans
+
+GAME PLAN
+
+While individually, some cards in the deck may lack in card quality, we make it up and then some in card quantity and efficiency. Once our commander is online, we'll be drawing ~4 cards per turn at a minimum, so we can't run too many expensive spells or they will get clogged up in our hand, and discarded at end of turn. Simplified plan
+
+    Get to ~6 mana with artifacts and land ramp.
+    Cast Xyris with protection spells in hand, preferably with a haste enabler on the board.
+    Draw cards and assemble a snake army.
+    Convert those tokens into escalating value:
+        Mana - Cryptolith Rite, Enduring Vitality, Springleaf Parade
+        Removal - Nullmage Shepherd
+        Direct Damage - Impact Tremors, Goblin Bombardment, Vicious Shadows, Purphoros, God of the Forge
+        Blockers & Attackers - Eldrazi Monument, Obelisk of Urd, Frostcliff Siege, Patchwork Banner, Heraldic Banner
+    Draw more cards, have more mana, cast more spells, find more answers. Outvalue the table and overwhelm their defenses. Always hold up mana for protection spells and/or removal.
+
+Being political and willing to offer/make deals will carry you further with this deck, as people often need the draw to hit land drops or find answers to other players.
+
+MULLIGANS
+
+What are we looking for in the starting 7?
+
+    Bare minimum:
+        3 Lands
+        1 Ramp Spell
+        1 Piece of Interaction/Protection
+    Ideally:
+        3-4 Lands
+        1-2 Ramp Spells
+        1 Piece of Protection
+        1 Haste Enabler
+
+If you have to choose, lean towards keeping too many lands rather than too few. Too many lands means we can still cast Xyris to draw into more gas. Never keep a 1 or 2 land hand unless it has a plan of action to reach 5-6 mana - including all 3 colors - without relying on any topdecks.
+
+Anthem effects are nice, but not necessary early on while opponents are usually willing to take 3 damage to draw 3.
+Win Conditions
+
+HOW DO WE WIN
+
+1) Combat Damage: Anthems to scale up the team.
+
+    Obelisk of Urd - Convoking this with 6 snakes in the early-mid game is worth it even if the only creature that would benefit that turn is our commander, and is also worth hard-casting for if it would close out the game.
+    Heraldic Banner - Choosing GREEN to give Xyris & Tokens +1/+0.
+    Patchwork Banner - Choosing SNAKES to give Xyris & Tokens +1/+1.
+    Eldrazi Monument - Gives all of our creatures +1/+1, flying, and indestructible.
+    Frostcliff Siege - Gives all of our creatures trample, haste, and +1/+0.
+    Banner of Kinship - Choosing SNAKES for potentially massive buff that can easily give +7/+7 or more.
+
+2) Burn: Impact Tremors, Purphoros, God of the Forge, Goblin Bombardment & Vicious Shadows
+
+    With these effects on the board, our opponents get burned every time our commander deals combat damage and/or someone draws extra cards.
+    Be mindful not to run these effects out too early, they can and will draw immediate heat (no pun intended) from the table when they see how many snakes can be made in a turn.
+    Goblin Bombardment:
+        Goblin Bombardment has turned into a pseudo-Counterspell in the late-game on more than one occasion. If we have more snakes than someone has life remaining, we can sacrifice snakes at instant speed to reduce their life total to 0 and stop their spell or ability from resolving.
+        Early game, Goblin Bombardment can be used to police the board and remove threats or troublesome creatures/planeswalkers.
+        Important note: a lot of value can be gained from declaring snake tokens as blockers, and then sacrificing them to do damage to players or other creatures before the combat damage step. This trick only works if the attacking creature does not have trample.
+    Vicious Shadows:
+        So far in 2026, I have played 83 games with this deck. Vicious Shadows has been a major player in winning 15 of those games. This card is an absolute powerhouse.
+        It is a deterrent against 3 common game actions:
+            Creature sweepers - Destroying all creatures would create a separate Vicious Shadows trigger for each creature that died, potentially winning the game on the spot.
+            Being attacked - Throwing a bunch of 1/1 snakes in front of an attacker, and making them choose between assigning all the damage onto just 1 snake, or killing the snakes and risking multiple Vicious Shadows triggers being aimed their way.
+            Aristocrats shenanigans - The archetype that's infamous for sacrificing and/or looping creatures into and out of the graveyard. Being an enchantment makes this hard, but not impossible, for black-focused graveyard decks to remove.
+
+3) Commander Damage: The Voltron Option
+
+    Sometimes lifegain decks can end up with triple digit life totals. Don't underestimate how attainable 21 commander damage is. Double strike can be thrown into the mix at instant speed with Embercleave for as little as , or an extra combat with Grim Reaper's Sprint for as little as . Just those 2 cards on Xyris can stack up 20 commander damage in just 1 turn, and that's not factoring in any of the anthems or other buffs like Rancor.
+    A Cryptolith Rite, Enduring Vitality, or Springleaf Parade paired with Kessig Wolf Run can often knock a player out of the game.
+    Be mindful to track commander damage, as a few hits for 3-5 in the mid game can easily put opponents in range of a Commander K.O.
+
+Deck Weaknesses
+
+HOW DO WE LOSE
+
+Now that we know what winning looks like, what is the deck's kryptonite? These are the types of spells and specific cards that the deck has trouble interacting with. I recommend saving [[Counterspell]] effects for situations like these:
+
+    Mass bounce - Cyclonic Rift, Devastation Tide, Aetherize, River's Rebuke, Evacuation, Consuming Tide, Terminus, Raise the Palisade, etc.
+    -X/-X on all creatures - Virulent Plague, Massacre Girl, Tip the Scales, Toxic Deluge, Elesh Norn, Grand Cenobite, etc.
+    Damage to all creatures - Blazing Volley, Pyroclasm, Blasphemous Act, etc.
+    Edict effects - Blasphemous Edict, Soul Shatter, Accursed Marauder, Slaughter the Strong, Tragic Arrogance, etc.
+    Graveyard swaps - Bringer of the Last Gift, Living Death, Living End, etc.
+    Artifact/enchantment wipes - Austere command, Farewell, Merciless Eviction, Bane of Progress etc. (Wiping out mana rocks, equipment, and anthems).
+    Wide board punishers - Rampaging Ferocidon, Trespasser's Curse, Massacre Wurm, Villainous Wrath, Deadly Tempest, Rakdos Charm's third mode, etc.
+    Nonland sweepers - Ruinous Ultimatum, Planar Cleansing, Hour of Revelation, Culling Ritual, All is Dust, Ugin, the Spirit Dragon, etc.
+    Card draw punishers - Smothering Tithe, Sheoldred, the Apocalypse, Orcish Bowmasters, Nekusar, the Mindrazer, Scrawling Crawler, Kederekt Parasite, etc.
+
+TL;DR: Attack the , , & decks with snake tokens first, they have the most blowout potential.
+Protection
+
+PROTECTION
+
+The commander is core to this deck's gameplay, so we need presidential level security here. Always hold up mana expecting at least 1 removal spell for Xyris. Never tap out to cast Xyris, wait a turn and ramp. It's Better to wait 1 turn than 2 with commander tax if he gets removed.
+
+You will often draw into multiple protection spells. Not all protection spells are made equal. Never commit more protection to Xyris than necessary. Below, these are broken down into several tiers:
+
+    Phase out, the premier protection. The only way to dodge edict-style removal in our deck.
+
+    Slip Out the Back - Xyris goes on vacation and returns with a +1/+1 counter.
+    March of Swirling Mist - Can protect Xyris and for or + pitch a blue card to phase up to 2 creatures.
+    Reality Ripple - Can be used on our important noncreature permanents as well.
+        Special note: these can be used on opponents permanents as well in dire circumstances to stop attacks/certain triggers.
+
+    Indestructible & Hexproof until end of turn, these are precious defense cards, use them only when necessary to keep Xyris alive.
+
+    Heroic Intervention - The gold standard.
+    Collective Resistance - Protects Xyris while removing up to 2 problematic permanents.
+    Tyvar's Stand - Treat =. Nothing is worse than tapping out to dump all your mana into buffing Xyris, just for someone to remove it in response, after wasting your protection spell as a pump spell.
+    Saved by the Shell - +1/+1 counter and trample on top of protection.
+    Defend the Rider - Any permanent, not just creatures.
+    Tamiyo's Safekeeping - Any permanent, not just creatures.
+
+    Hexproof until end of turn, use these before the above cards if facing single-target removal and not board wipes.
+
+    Royal Treatment - Leaves Xyris with a permanent +1/+1 and Ward .
+    Lazotep Plating - Makes all our permanents AND OURSELVES hexproof. 1/1 Zombie token is gravy on top.
+
+    Indestructible only, best against damage or destruction focused boardwipes.
+
+    Origin of Metalbending - Indestructible only, no hexproof.
+        Wasn't originally a protection spell slot, but upgraded from a Nature's Claim to be more flexible.
+    Eldrazi Monument - Indestructible, flying, +1/+1.
+
+    Counterspells - sometimes we don't have the perfect protection spell answer or we need to stop someone else from winning.
+
+    Counterspell - Best answer to creature-based boardwipes like Massacre Wurm or Bringer of the Last Gift.
+    Mana Drain - Counterspell but better.
+    Negate - Typically used to stop board wipes or game-ending spells.
+    Fierce Guardianship - Negate but free.
+    Arcane Denial - Replaces itself and generates 2 more snake tokens with Xyris out.
+
+    Other
+
+    Deflecting Swat - Free interaction against single target removal or counterspells.
+    Swiftfoot Boots - The best protection against single target removal.
+    Rising of the Day, Hit It!, & Frostcliff Siege - Not exactly protection per se, but swinging Xyris immediately with haste leaves less time for opponents to remove it, and makes recovering from board wipes much easier.
+    Dragonfire Blade - Hexproof from Monocolored. Comes down for and equips to Xyris for .
+        Basically, if they want to target Xyris with this equipped, they would need to be playing a colorless deck, or a black-based multicolor deck like , , or
+        Link to Scryfall's most common non-monocolor targeted removal.
+
+Mana Acceleration
+
+RAMP & COLOR FIXING
+
+Always hold up mana expecting at least 1 removal spell for Xyris. Never tap out to cast Xyris, wait a turn and ramp.
+
+The deck is ~50% Green, ~30% Blue, ~20% Red. Take that into consideration, as well as the cost of cards in our hand, when choosing which lands we grab with ramp spells. There are 19 pieces of ramp: 2 Creatures, 5 Sorceries, 10 Artifacts, & 2 Enchantments to help accelerate our game plan 1-2 turns early.
+
+    Creatures
+
+    Sakura-Tribe Elder - The G.O.A.T. - Rampant Growth with a body. Steve is both green and a snake for the purposes of our anthem effects.
+    Enduring Vitality - Worst case scenario, this is a mana dork that is resistant to non-exile removal.
+
+    Sorceries
+
+    Rampant Growth & Shared Roots - Simple for 1 tapped basic.
+    Farseek, Nature's Lore, & Three Visits - mana for typed lands, which can grab a triome or shocks in addition to basics.
+
+    Artifacts and Enchantments
+
+    Sol Ring, Arcane Signet, Fellwar Stone - The classics.
+    Talisman of Creativity, Talisman of Curiosity, Talisman of Impulse - Opting for talismans over signets here because there are many single-pipped spells that would be clunky to cast with signets.
+    Decanter of Endless Water & Thought Vessel - no maximum hand size.
+    Heraldic Banner & Patchwork Banner - As previously mentioned, naming green and snakes respectively to buff the team.
+    Springleaf Parade - at or this can come down before Xyris and create some mana dorks.
+    Hit It! - Mathematically, we're looking at a ~92% chance to hit a land when we play this.
+
+    Post-Xyris Mana
+
+    Cryptolith Rite - The gold standard.
+    Enduring Vitality - For more than Cryptolith Rite, you get a 3/3 body with vigilance that returns as a Cryptolith Rite when it dies. While a creature, it can tap for //.
+    Springleaf Parade - Slightly worse Cryptolith Rite for .
+        All 3 have extreme synergy with Rising of the Day, Hit It!, & Frostcliff Siege, as well as Grim Reaper's Sprint untapping all of our creatures when it enters.
+
+Lands
+
+LAND BASE
+
+The plan here is to have access to all three of our colors as soon as possible, and have our lands enter untapped near 100% of the time.
+
+    Rainbow lands - Command Tower, Exotic Orchard, Ketria Triome, & Reflecting Pool.
+    Dual lands - Tropical Island, Volcanic Island, & Taiga.
+    Shock lands - Breeding Pool, Steam Vents, & Stomping Ground.
+    Check lands - Hinterland Harbor, Sulfur Falls & Rootbound Crag.
+    Slow lands - Dreamroot Cascade, Stormcarved Coast, & Rockfall Vale.
+    Fetch lands - Misty Rainforest, Scalding Tarn, Wooded Foothills.
+    Battlebond Lands - Rejuvenating Springs, Training Center, & Spire Garden.
+    Utility lands - Reliquary Tower, Kessig Wolf Run, Minamo, School at Water's Edge, Boseiju, Who Endures.
+    Basics - 7 Forest, 2 Island, & 2 Mountain.
+
+When paying for mana costs, be smart about how you pay for spells. Planning ahead is very important for sequencing and playing to our outs. For generic mana costs, use colorless sources like Sol Ring and Reliquary Tower first. After that, use mountains, as our deck runs very few red-pipped cards. After that, begin using green/blue depending on the kind of interaction you are holding (or bluffing with ). Lastly, depending on board state, use a few snakes with Cryptolith Rite, while holding our tricolor sources like Arcane Signet or Command Tower for last.
+Removal
+
+REMOVAL
+
+    Flexible Removal
+
+    Resculpt - Exile artifact or creature, give them a 4/4 elemental.
+    Beast Within - Destroy any permanent, give them a 3/3 beast.
+    Reality Ripple - In a worst-case scenario, phase out a single scary creature/artifact/land for a turn cycle.
+    Goblin Bombardment - Early-mid game this can be used to police the table by converting snakes into targeted damage at creatures and planeswalkers.
+    Boseiju, Who Endures - Can hit an artifact/enchantment/nonbasic land.
+
+    Creature Removal
+
+    Pongify & Rapid Hybridization - Blue Swords to Plowshares and Blue Path to Exile.
+    Mjolnir, Hammer of Thor - 4 damage single-target, or 2 damage to everything
+    Slip Out the Back - In a worst-case scenario, phase out a single scary creature for a turn cycle.
+
+    Artifact / Enchantment
+
+    Nullmage Shepherd - Repeatable effect: tap 4 untapped creatures (even those with summoning sickness, or itself) to destroy artifacts/enchantments.
+    Collective Resistance - : Destroy an artifact & Destroy an enchantment & "Counter" an opponent's removal spell aimed at Xyris? That's better than a Cryptic Command.
+    Origin of Metalbending - Modal charm that's a Naturalize & Mortal's Resolve stapled together.
+
+Card Swaps and Cuts
+
+Card Swaps, Cuts, & Choices
+
+When set up, this deck is very high card on velocity. If Xyris swings in for just 3 damage each time, that's 4 cards we're drawing every single turn. With that many cards, anything that costs 4+ mana tends to rot in your hand in favor of casting multiple , , or cost spells each turn.
+Nov 13, 2026
+
+    Pia, Aether Ascetic added, Molten Gatekeeper removed.
+        Toolbox tutor that can find:
+            Haste enabler: Frostcliff Siege, Rising of the Day, & Hit It!.
+            Burn finisher: Goblin Bombardment, Purphoros, God of the Forge, & Vicious Shadows.
+            Mana tapper: Enduring Vitality, Cryptolith Rite, & Springleaf Parade.
+            Extra combat: Grim Reaper's Sprint
+            Draw engine: Anthropological Mission
+    Hit It! added, Fires of Yavimaya removed.
+        I have used the activated ability of Fires of Yavimaya maybe 3 times in ~300 games.
+        Curving out with a haste enabler that ramps seems much more favorable than a one-time +2/+2.
+        Hit It! has a ~90% chance to hit at least 1 land in 5 cards.
+    Saved by the Shell added, Overprotect removed.
+        Overprotect is only better if used when Xyris is attacking / in our first main phase.
+        Saved by the Shell is better when we need protection outside of combat / on another player's turn, as the +1/+1 counter will stick around until our next combat.
+        Tokens from Springleaf Parade will lower the cost to just .
+    Mjolnir, Hammer of Thor added, Blasphemous Act removed.
+        Can be a sweeper for Scute Swarm/Avenger of Zendikar tokens when using the discard ability.
+        Overcosted on the 4 damage removal compared to Flame Slash.
+        When combining the mana cost of and equip cost , this card is on par for a damage doubler compared to Twinflame Tyrant
+    Anthropological Mission added, Heritage Reclamation removed.
+        57% of this deck is noncreature spells. After 2 loots, this is pure draw.
+    Boseiju, Who Endures added, Forest removed.
+        Easy 1-for-1 swap to add extra artifact/enchantment/nonbasic-land removal.
+    Tropical Island added, Forest removed.
+    Volcanic Island added, Island removed.
+    Taiga added, Mountain removed.
+    Reflecting Pool added, Prismatic Vista removed.
+
+Sep 23, 2026
+
+    Banner of Kinship added, Beastmaster Ascension removed.
+        Provides an immediate impact, with a much higher ceiling.
+    Prismatic Vista added, Mountain removed.
+
+Apr 5, 2026
+
+    The One Ring added, Vision Skeins removed.
+    Minamo, School at Water's Edge added, Island removed.
+        Can untap The One Ring for extra draws.
+        Can grant our comander pseudo-vigilance or remove stun counters.
+    Cyclonic Rift added, Combine Chrysalis removed.
+        Offensive and/or defensive removal.
+
+Mar 20, 2026 - The Budget Breaker
+
+This deck is no longer being constrained to a $100 budget. The budget version can be found here, but is no longer being updated: https://moxfield.com/decks/qDPReYB3RUq3bbW4gWwr7A
+
+    Steam Vents added, Shivan Reef removed.
+    Breeding Pool added, Yavimaya Coast removed.
+    Stomping Ground added, Karplusan Forest removed.
+        Upgrading pain lands to shock lands
+    Training Center added, Cascade Bluffs removed.
+    Rejuvenating Springs added, Sodden Verdure removed.
+    Spire Garden added, Cinder Glade removed.
+        Upgrading multicolor lands.
+    Scalding Tarn added, Ash Barrens removed.
+    Misty Rainforest added, Bountiful Landscape removed.
+    Wooded Foothills added, Forest removed.
+        Upgrading to on-color fetchlands.
+    Nature's Lore added, Cultivate removed.
+    Three Visits added, Kodama's Reach removed.
+        Upgrading to 2 CMC ramp.
+    Heroic Intervention added, Gaea's Gift removed.
+    Deflecting Swat added, Selfless Safewright removed.
+    Fierce Guardianship added, Long River's Pull removed.
+        Upgrading protection package.
+    Purphoros, God of the Forge added, Psychosis Crawler removed.
+        Upgrading win condition.
+    Ketria Triome added, Joint Exploration removed.
+        Upping the land count to 37.
+    Mana Drain added, Junk Winder removed.
+        Upgrading interaction.
+
+Feb 6, 2026
+
+    Fellwar Stone added, Shadow of the Second Sun removed.
+        SotSS sounded good in theory, but was very awkward to play around. I typically play nothing in main phase 1 to see what we draw into with Xyris, but if you play SotSS in main phase 2, it will not trigger for that turn.
+    Springleaf Parade added, A Realm Reborn removed.
+        ARR is good, but having -drops stuck in hand felt awful.
+    Junk Winder added, An Offer You Can't Refuse removed.
+        Testing some more proactive board interaction.
+    Psychosis Crawler added, Tuktuk Rubblefort removed.
+        Rubblefort was the weakest of the haste enablers. This adds another finisher to the deck.
+
+Jan 25, 2026
+
+    Shadow of the Second Sun added, Wilderness Reclamation removed.
+        Same effect but for more, we draw an extra card, untap our mana rocks, and our creatures have "vigilance."
+        Extra synergy with Cryptolith Rite, Enduring Vitality, etc.
+    Selfless Safewright added, Snakeskin Veil removed.
+        with convoke means this will often cost or less with our snake tokens.
+        A Heroic Intervention but only for snakes.
+    Sodden Verdure added, Flooded Grove removed.
+        Tango land cycle continued, now just missing .
+        Filter lands are okay, but they feel clunky when you get multiple of them early in a game.
+
+Dec 2, 2025
+
+    Origin of Metalbending added, Nature's Claim removed.
+        more mana, but becomes a modal charm for protection, and is still on-rate for a Naturalize effect.
+    Shared Roots added, Tempt With Discovery removed.
+        Earlier ramp makes this deck run smoother, and this is functionally a second copy of Rampant Growth.
+
+September 7, 2025
+
+    Flooded Grove added, Vineglimmer Snarl removed.
+    Cascade Bluffs added, Game Trail removed.
+        Swapping out the reveal lands for filter lands, as the reveal lands have been entering tapped more often than I'd like.
+
+August 9, 2025
+
+    Vicious Shadows added, Ezuri's Predation removed.
+        Predation was okay and won a few games paired with Impact Tremors, but was too often a dead card either due to available mana or the size of the enemy creatures we were trying to remove.
+        Shadows is a board wipe deterrent, that has extreme synergy with Goblin Bombardment and the next card being added.
+        Importantly, Shadows is triggered by ANY creature dying, not just ours, so this also doubles as an aristocrats punisher.
+    Blasphemous Act added, Arachnogenesis removed.
+        Blasphemous Act will almost always cost just , can be more of a proactive answer, and synergizes extremely well with Eldrazi Monument.
+        Although spiderfog is one of my favorites, it has underperformed. Often, it sits in hand as a dead card, or I never find it when it's needed.
+    A Realm Reborn added, Growing Rites of Itlimoc removed.
+        Itlimoc was almost always guaranteed to whiff on the ETB, running only 5 creatures in the list.
+        Land removal in Bracket 2 is almost nonexistent other than Ghost Quarter effects, or spells like Beast Within.
+        Large lump sums of green mana wasn't always what this deck wanted, as it could really only be utlized by dumping a bunch of artifacts out of our hand, or pumped into our commander via Kessig Wolf Run.
+    March of Swirling Mist added, Shore Up removed.
+        Phasing is much better protection than hexproof, and this gives the option to phase multiple targets as well.
+
+July 5, 2025
+
+    Nature's Claim added, Gogo, Mysterious Mime removed.
+        Gogo was very good, but skyrocketed from $0.50 to over $12.
+
+June 19, 2025
+
+    Fires of Yavimaya added, Champion of Lambholt removed.
+        Having extra haste enablers makes Cryptolith Rite/Enduring Vitality stronger, and makes rebuilding much easier after board wipes.
+    An Offer You Can't Refuse added, Ice Out removed.
+    Gogo, Mysterious Mime added, Vandalblast removed.
+        Red Sakashima of a Thousand Faces with haste? Seems good.
+    Wilderness Reclamation added, Nature's Will removed.
+    Farseek added, Explore removed.
+    Joint Exploration added, Growth Spiral removed.
+        Digs 2 cards deeper, for just more, or I can fire it off as just a draw spell with less color intensity.
+    Grim Reaper's Sprint added, Essence Warden removed.
+        An extra combat, untap, and +2/+2, at the cost of one snake token and .
+        Insane synergy with Cryptolith Rite and Enduring Vitality (especially with haste), tap them all for mana, and then Grim Reaper's Sprint untaps them all on enter.
+
+May 7, 2025
+
+    Bountiful Landscape added, Forest removed.
+    Shivan Reef added, Island removed.
+    Karplusan Forest added, Mountain removed.
+    Dragonfire Blade added, March of the World Ooze removed.
+        March of the World Ooze is a very powerful card, but was too unwieldy of a cost to fit in while still holding up mana for protection and/or countermagic.
+        Dragonfire Blade Comes down for and equips to Xyris for . Prevents almost all of the most prominent removal from hitting Xyris: Swords to Plowshares, Path to Exile, Beast Within, Chaos Warp, Generous Gift, Feed the Swarm, Deadly Rollick, Pongify, Rapid Hybridization, Reality Shift, Stroke of Midnight, Infernal Grasp, Darksteel Mutation, Resculpt, Ravenous Chupacabra, Imprisoned in the Moon, Tragic Slip, Doom Blade, etc.
+        Basically a cheaper Champion's Helm that costs instead of .
+
+April 15, 2025
+
+    Frostcliff Siege added, Lavaspur Boots removed.
+        Haste + Power + Trample for everything.
+    Heritage Reclamation added, Nature's Claim removed.
+        1 More mana, but option to cycle and/or grave hate.
+    Essence Warden added, Arcane Bombardment removed.
+        Arcane Bombardment is undoubtedly powerful, but turned into an awkward side quest to try to maximize its value.
+    Champion of Lambholt added, Nightshade Dryad removed.
+        Mass Evasion + a big body.
+    Tuktuk Rubblefort added, Poison Dart Frog removed.
+        Reach blocker that gives our entire board haste.
+    Tempt With Discovery added, Fertile Ground removed.
+        Lets us grab Reliquary Tower + Kessig Wolf Run + Commande Tower + Exotic Orchard under the guise of group hug.
+
+March 20, 2025
+
+    Nightshade Dryad added, Fellwar Stone removed.
+        Trying out ramp that can deter attacks.
+    March of the World Ooze added, Tarrian's Soulcleaver removed.
+        I've run into multiple games where I gave Xyris indestructible on a board wipe. Making it so big, that an attack would risk drawing me more cards than I had left.
+    Enduring Vitality added, Rose Room Treasurer removed.
+        Trying a different angle to convert snakes into mana.
+    Cryptolith Rite added, Druids' Repository out
+        Druids' Repository often felt clunky due to wanting to swing for mana, but not wanting to swing to hold back blockers.
+
+August 12, 2024
+
+    Nullmage Shepherd added, Trygon Predator removed.
+        Much more repeatable removal, and not reliant on combat. Our snakes can be leveraged into removing 2-4 pieces on the endstep before our turn. This effect does not care about summoning sickness.
+    Embercleave added, Temur Battle Rage removed.
+        Permanent effect that also grants+1/+1 vs. 1 turn effect. Three snake tokens attacking with Xyris makes Embercleave also cost just .
+    Negate added, Decisive Denial removed.
+        Don't like giving opponents the opportunity to pay their way out of a counterspell, also lowered the color intensity.
+    Tarrian's Soulcleaver added, Forgotten Ancient removed.
+        Still putting Coutners on Xyris, but now it's less prone to being caught up in board wipes, and provides Vigilance to keep up a big flying blocker.
+    Patchwork Banner added, Chromatic Lantern removed.
+        Buffs commander to draw more cards, and make more snakes / larger snakes.
+    Reality Ripple added, Vines of Vastwood removed.
+        Can help Xyris AND noncreatures dodge edicts and removal, and reduces colored mana pip intensity from to .
+    Ezuri's Predation added, Reality Shift removed.
+        This was my cut to swap in a synergistic board wipe.
+    Lazotep Plating added, Simic Charm removed.
+        Found myself holding Simic Charm for its blanket hexproof mode almost exclusively. Upgraded to an effect that makes a token AND makes me hexproof as well.
+
+Earliest Cuts
+
+    Howling Mine, Dictate of Kruphix, Kami of the Crescent Moon, Font of Mythos, Temple Bell, Otherworld Atlas, Rites of Flourishing - I use Xyris attacks as political leverage, buying good will in the early game by helping the player who has missed land drops. In the mid-game I ask other players if they want to take a hit to dig for an answer to a common threat. In almost no circumstance do I want to blindly give free draws to either an archenemy, or the whole table if I am the Archenemy.
+    Raise the Palisade, Whelming Wave, Showstopping Surprise - the latter two would also remove all the snake tokens.
+    Primal Might, Master's Rebuke, Epic Confrontation, Friendly Rivalry, Animist's Might, Inscription of Abundance, Prizefight, Ram Through - The whole "fight spells" package was ditched pretty early on.
+    Snakeform, Turn to Frog, Turn - These effects were initially ran alongside the "fight spells" package but it was often a 5 mana 2-for-1 to remove a threat.
+    Propaganda - We need to be the aggressors, and we have snake tokens as blockers.
+    Ruby, Daring Tracker, Zhur-Taa Druid, Whisperer of the Wilds - Cut all the mana dorks in favor of land tutors and mana rocks to increase resiliency against board wipes.
+    Roar of Resistance - I'd rather pay extra for an effect to give ALL of our creatures haste.
+    Fecundity - Very risky, can accidentally feed aristocrat decks.
+    Teferi's Puzzle Box - Decent synergy, but drew a lot of heat from opponents, and was tiring explaining how it worked every turn.
+    Skullclamp - Very good card, but anti-synergy with anthem cards buffing the toughness of tokens.
+
+Tracking Game Data
+
+BREAKING DOWN THE DATA 2025
+
+This data is strictly from SpellTable games, which may skew the results. Regular playgroups will find and adapt to weaknesses and playstyles that random one-off encounters will not.
+
+    Starting with the new year in 2026, I have begun tracking more points of game data, inspired by the EDHRECast's yearly breakdown.
+    I have bracketed this deck UP to bracket 3, while still building to bracket 2 guidelines, as it has been winning more than its fair share of games at bracket 2.
+    It has also been pushing games to end quicker than the 8 turn minimum that is laid out in bracket 2 guidelines.
+    In 2025 I played 216 games with this deck.
+        42 games using the Pre-bracket 1-10 power level system in the 5-7 range
+        135 games at bracket 2
+        25 games of mixed bracket 2-3
+        14 games at bracket 3
+    This deck won an alarming 156 games, or 72%.
+    Spelltable's turn order randomizer worked well, with my average seat/turn order being 2.52, near the true average of 2.5
+    Deck MVP's - these cards were noted as a significant contributing factor to the win in my post-game notes.
+        Impact Tremors - 35 mentions
+        Goblin Bombardment - 29 mentions
+        Molten Gatekeeper - 27 mentions
+        Embercleave - 21 mentions
+        Windfall - 21 mentions
+        Eldrazi Monument - 20 mentions
+        Obelisk of Urd - 12 mentions
+        Vicious Shadows - 8 mentions
+            A late addition in 2025, but already putting in multiple wins in 2026.
+        Grim Reaper's Sprint - 8 mentions
+            Another late addition that has been leading to some explosive turns.
+    In memoriam - cards that have been noted as significant contributors to wins, but have been since cut from the deck.
+        Ezuri's Predation - 11 mentions
+        Growing Rites of Itlimoc - 7 mentions
+        Teferi's Puzzle Box - 6 mentions
+        Tarrian's Soulcleaver - 4 mentions
+        Nature's Will - 3 mentions
+
+Cards that might be added in the future
+
+MAYBE PILE
+
+    Kyren Negotiations - Burn effect that works at instant speed, and ignores summoning sickness.
+    Seize the Spotlight - : Somewhere between draw 3 & create 3 treasures - OR - steal 3 creatures for the turn (while ignoring hexproof/shroud).
+    Moonlit Meditation - Option to replace the first snake we make each turn with our best creature, mana rock, or anthem.
+    Waterbender Ascension - Coastal Piracy + Rogue's Passage for , plus the activated ability to grant unblockable can be paid with snake tokens or anthem artifacts / equipment.
+    Collective Inferno - Has convoke, so this will cost most of the time.
+        This would make snakes do double damage in combat, but Impact Tremors would be unaffected.
+    Rimefire Torque - Choose snakes, copy a spell for free every turn cycle.
+    Turbulent Springs & Turbulent Wilderness - fetchable Stormcarved Coast & Dreamroot Cascade.
+        In a normal 4-player commander pod, assuming no missed land drops:
+            Seat 1: Untapped as 4th land. (3rd land if 2+ players ramp lands)
+            Seat 2: Untapped as 4th land. (3rd land if 1+ players ramp lands)
+            Seat 3: Untapped as 3rd land. (2nd land if 3+ players ramp lands, EXTREMELY UNLIKELY barring Gemstone Caverns or Burgeoning)
+            Seat 4: Untapped as 3rd land. (2nd land if 2+ players ramp)
+    Training Compound - New (unfinished) land cycle that cares about basics
+    Orcrist, Goblin-cleaver - Contextually, this is an improved version of The Reaver Cleaver.
+    Necklace of Girion - Mana rock that helps grow Xyris.
+    Hall of Echoes - Clone Xyris or a wincon like Purphoros, God of the Forge or Molten Gatekeeper.
+    Vanishing - A permanent & reusable Reality Ripple attached to Xyris.
+
+Star Trek
+
+    Own the Day - Extra combat and main phase for just .
+    Deep Space 9 - ETB AND Upkeep: exile top 4 of library and put permanents into play, including lands.
+        ~71% hit rate with only 28 instants/sorceries.
+        Station for 9+ gives us a +3/+3 anthem.
+    Quark, Humble Proprietor - Red Smothering Tithe + Ghostly Prison almost.
+        Make a treasure on EACH player's turn, and also prevent people from wanting to swing at you because they wouldn't want you to block with Quark and "unlock" all the treasures.
+
+.
+
+.

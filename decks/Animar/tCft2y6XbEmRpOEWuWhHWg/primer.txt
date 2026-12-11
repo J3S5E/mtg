@@ -1,0 +1,113 @@
+Primer
+Summary
+
+This deck is made for big things to go BRRRRR. We get Animar out, and quickly buff with counters, getting out other things that double or increase the counter count.
+
+There are plenty of cards you can swap out for others, especially for a budget, so don't be worried about the price tag. This is my favorite deck so it's gotten the most investment.
+
+I've tried to tag all of the cards so those who use this can see what cards serve what function. Leave comments if you have any suggestions!
+Warnings
+
+Some of these cards can be very salt inducing, so use them at your own risk. They are split into 2 categories, Counter Value (Count your value) and Salt Stoppers.
+Counter Value
+
+We have a good number of cards that will just increase the value of your big things, from effects to Counter adders. Just look at the tags for those! For an extra counter each time you add counters, we have 4 Creatures (Pir, Imaginative Rascal, Defiler of Vigor, Tyranid Prime, Kami of Whispered Hopes), 1 Artifact (Ozolith, the Shattered Spire), and 1 Enchantment (Hardened Scales).
+
+We also have some cards that would double the number of counters on creatures as a one time or a recurring effect. Expect these to be countered/removed/torn up by your opponents otherwise the game gets out of hand. (Solidarity of Heroes, Hydra's Growth, Broodlord, Ascendant Acolyte, Clamavus, Vorinclex, Monstrous Raider
+Salt Stoppers
+
+These are cards that are intended to protect you from removal and setting your board back. This includes stopping your opponents from doing things that would stop you. If they get upset, remind them its rude of them to stop you from playing the game.
+
+You can drop Bane of Progress for 2 green if Animar has 4 counters, destroying half the table's board. With The Ozolith, Animar comes back just as big as before with a board wipe. Wandering Archaic makes your opponents pay 2 more for counterspells. Ruric Thar, The Unbowed and Shadow in the Warp stop spellslingers. Tyrant Guard gives you a chance at indestructible on a board wipe. With a card that adds extra counters, Ochre Jelly can never die. Ozzy and the Ochre means you can bring it to massive proportions.
+Wild Things
+
+Only an Island left when Animar has 1 counter? Cool, lets do this madness that I've done:
+
+    Cast Cloud of Faeries with our open Island, untapping two forests. (Animar = 2)
+    Cast Pir, Imaginative Rascal using a single forest and finding its buddy for a later turn. (Animar = 3)
+    Cast Simian Simulacrum for free, giving Animar the counters. Thanks to Pir, Animar gets 3 from that and 2 from cast (Animar = 8)
+    Cast Tyrant Guard for = 5 to give Animar some protection and draw a card (Animar = 10)
+
+Card Changes
+
+The considering section has a mix of cards I tried and didn't love as well as cards I want to try but haven't had a chance to.
+Budget Cuts
+
+These are a list of cards I'd recommend cutting for budget, replacing them with similar effects or cards you want to play! My cutoff for cards is at $3 for the budget cuts. Most things over $10 can be removed as that's a lot for a single card. The top removals are up front, then its in a random order. If it was just released in MOM, my cutoff is $6 because those cards will probably drop in price.
+
+Non-creatures: Expensive lands, Unbound Flourishing, All Will be One, Shadow in the Warp
+
+Creatures: Vorinclex, Monstrous Raider, Ancient Bronze Dragon, Urabrask, Heretic Praetor, Toothy, Imaginary Friend, Pir, Imaginative Rascal], Shivan Devistator
+Cards to keep over $3
+
+Temur Ascendancy - Once you get the Animar Engine running, this keeps it going and can end the game in a turn.
+
+Hardened Scales - It's barely above 3 and is a hugely beneficial effect
+
+Mystic Remora - Drawing cards is important and no one wants to pay 4 mana. Punish the blue players with their own card!
+
+The Ozolith - This was 3 times more than I've ever paid for a single card and it is beyond broken in this deck. Board wipe? Cool, Animar is coming back with that many counters PLUS the other counters on the board. Oh and since Vorinclex was out, that's doubled. You can play it turn 1 and people know they're about to face some pain.
+
+Not of This World - It's a free counterspell.
+
+Bane of Progress - This is your best board wipe.
+
+Wandering Archaic - Free if animar has 5 counters on it. Someone tries to counterspell you? They better pay 2 or you'll counterspell their spell with their spell. Someone wants to overload cyclonic rift? I'll take that.
+
+Karlach, Fury of Avernus - Game ender. Extra combats with beefy big wheatie-eating boiz? That's game.
+
+Defiler of Vigor - pips are no longer an issue
+
+Biophagus This is a 2 cost mana dork that replaces your need for a mana rock AND gives a animar a counter when they enter.
+Cards I've Tried and Removed
+
+Endless One - While it is great because you can cast it for free, it has no other effects while Stonecoil Serpent has the same cost and is protected from most commanders and has reach and trample. If you want to go down the free casting route, aim for more colorless spells. Otherwise, spend 1 extra mana on a colored spell.
+
+Gwenna, Eyes of Gaea
+A Conversation in 1917
+
+"Will, why would you do that, so many of our creatures will enter with 5 or more power!" - Johnny Madeupseed
+
+"Well Johnny, Gwenna only cares about the power written on the card, not the power it will be when it enters. So your comrade, while part of the proletariat, is only a 1/1 or a 0/0 when you cast it. It will still enter as a Big Boi and destroy the bourgeoisie known as your opponents who try to win by keeping their hands clean and only doing damage outside of combat." - Me
+
+"Will, that was a ramble, but I think I get it. Gwenna won't untap for most of the spells because they're part of the working class" - Johnny
+
+"That's right. Now get back out there to the factories kiddo. You should be getting that promotion now that you're 11 years old!"
+
+Goblin Anarchomancer - It makes us tap for 2 lands, doesn't use Animar's discount, and gives us the effect that we'd get for casting one creature with Animar.
+Too many pips
+
+These cards have too many color pips. Unless its a high powered card, we want to use one land per creature. Apocalypse Hyrda, Grumgully, the Generous, Parcelbeast,Surrak Dragonclaw, The Swarmlord
+Non-creature cards
+
+They don't synergize well with this deck. You should spend your mana on creatures that offer similar effects.
+Conclusion
+
+Oh no, I made this and my friends hate me! Welcome to the club buddy. At least we made big things go BRRRRR and we didn't play counterspells or extra turns. Sure, we blew up all their artifacts and enchantments, but they deserved it.
+Bonus
+
+If you want to make this deck more fun, I'm working on converting the deck to Praetomar, a deck with all 3 versions of the 3 praetors that fit this color scheme.
+Praetors? I've got questions:
+
+Is it good? Yes.
+
+Is Jin saltier than the Dead Sea in every form? Yes. It has more than 290% salinity.
+
+Is the saga Urabrask kinda useless in this deck? Yes.
+Footnotes
+Counter Value
+
+Defiler of Vigor makes the list because most of the spells here are green permanents, so when Animar gets a counter, it gets another from Defiler.
+
+Tyranid Prime makes the list because the spells will hopefully lead to you triggering Evolve on most creatures, including Animar.
+
+Broodlord is in the list because you cast it for and Animar's counters - 3, then put all those counters on Animar, nearly doubling the counters.
+
+Ascendant Acolyte makes the list because its doubles the counters on the field then doubles that on your upkeeps.
+
+Clamavus doubles the potency of the counters.
+Budget Cuts
+
+All Will Be One can pop off, but the deck already does that.
+
+Shadow in the Warp gives you a pass on your first instance of commander tax and punishes mono-blue players.

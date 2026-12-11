@@ -1,0 +1,8 @@
+1 Treasure (TBLB) 29
+1 Beast (TBLC) 25
+1 Prosperous Bandit (TBLC) 23
+1 Saproling (TBLC) 30
+1 Hamster (TBLC) 22
+1 Cat (TBLC) 26
+1 Beast (TBLC) 24
+1 City's Blessing (TBLC) 40

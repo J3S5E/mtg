@@ -1,0 +1,22 @@
+Primer
+Game Plan: Use Miirym to generate massive value off Dragon ETBs, leveraging clone effects, extra combat steps, and token doublers to overwhelm the board. Focus on ramping early, dropping impactful Dragons, and duplicating them for brutal snowball turns. You are not a control deck—you’re a momentum engine. Your job is to go over the top, fast and loud.
+
+⸻
+
+Turns 1–3: Set the Table •Ramp priority: Sol Ring, Birds of Paradise, Three Visits, Nature’s Lore, Skyshroud Claim, Farseek. •Fetch all three colors ASAP—temur base can be fragile early. Prioritize green for ramp and blue for clones. •Early plays: •Dragonlord’s Servant / Dragonspeaker Shaman – acceleration. •Selvala, Heart of the Wilds – ramps hard, draws cards. •Temur Ascendancy / Elemental Bond / Garruk’s Uprising – engine pieces that turn creatures into card draw. •Herald’s Horn – discounts Dragons and gives card advantage. •Rhythm of the Wild – protects and hastes. Big deal.
+
+⸻
+
+Turns 4–6: Deploy Miirym and Go Off •Get Miirym down with protection up if possible (Fierce Guardianship, Heroic Intervention, Rhythm of the Wild). •Start playing Dragons—each one gives you a free token copy. •Drop Goldspan Dragon, Bonehoard Dracosaur, Thundermane Dragon, Terror of the Peaks, Ancient Silver/Ancient Copper, Klauth—each doubles your threat output. •Clone support: •Spark Double, Sakashima of a Thousand Faces, Sakashima the Impostor, Roaming Throne – double Miirym, double triggers. •Start snowballing. Every Dragon creates more value, more pressure.
+
+⸻
+
+Turns 7+: Detonate the Table •Extra Combat Finishers •Damage Doublers / Storm Bombs: •Terror of the Peaks, Scourge of Valkas, Utvara Hellkite – scale off token generation. •Parallel Lives – doubles Miirym’s tokens. Bonkers. •Utility / Protection: •Jeska’s Will, Mana Drain – fuel big turns. •Cyclonic Rift, Blasphemous Act, Beast Within, Chaos Warp, Rapid Hybridization – reset or pick off problem pieces. •Dragon synergy payoff: •Dragon Tempest gives haste + burns down the table. •Dragon’s Hoard and The Great Henge = cards and mana.
+
+⸻
+
+Key Synergies & Combos •Miirym + Clones → Exponential value (multiple Miiryms means multiple token triggers per Dragon). •Miirym + Parallel Lives / Sakashima + Temur Ascendancy → Draw engine and lethal board. •Fanatic of Rhonas → Lethal Alpha with all the tokens out. •Ureni of the Unwritten / Last March of the Ents → Massive board refills and insurance plays.
+
+⸻
+
+Closing Tips •Protect Miirym. She’s the heart of the engine—no Miirym = just a bunch of expensive lizards. •You don’t need to win with combat. Dragon Tempest + Terror of the Peaks + 3+ token generators can table a pod. •Most clone effects should be pointed at Miirym. Occasionally you’ll want to copy an Ancient Copper/Silver or Old Gnawbone. •Watch for overextending into wipes—clone effects and token doubling can let you rebuild in one swing.

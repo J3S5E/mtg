@@ -1,0 +1,85 @@
+Primer
+Introduction
+
+Hey I have no idea why you're looking at this deck, but I'm curious: who are you? What do you find interesting about this deck? What card choices don't really jive with you?
+
+For random information about my deckbuilding choices, see the "Random Thoughts" section.
+
+I like a lot of the ideas in this other deck: https://archidekt.com/decks/5549660/i_drink_your_milkshake
+General Info
+
+This is a value pod deck. It is, interestingly, barely a commander deck at all. You can function quite nicely without ever casting Yasova Dragonclaw. She provides a bit of extra value, but is ultimately unnecessary for the operation of the deck.
+
+This is not a theft deck. It functions more like a control deck, in that you "destroy" your opponents creatures by stealing them and sacrificing them. Not even necessarily for value, you just attack with them and then kill them to some random effect.
+
+I tried playing this more of a theft deck, but I was disappointed in how much mana and how many resources are necessary to actually steal anything. Additionally, it's hit or miss whether the creature you steal is actually useful. Sacrificing, on the other hand, is supposed to be a downside, so the effects that you get are generally higher power level for less mana. You also care a little less about the relative quality of the stolen creature since it's going to die anyway. Usually all that matters are its mana value (for Birthing Pod) and its power (as in, whether or not you can steal it in the first place).
+
+This deck is not intended for optimized play. As I have built it, you can be competitive and have fun in a mid-power environment.
+
+As a cool fact, I had originally been playing this deck wrong. Xenagos, God of Revels triggering on combat doesn't actually let Yasova steal bigger creatures.
+Winning the Game
+
+The main win condition in this deck is creature combat, combined with burying your opponents in card advantage.
+
+Land destruction is a minor subgoal to put opponents off balance, Obsidian Charmaw and Acidic Slime combined with Thassa, Deep-Dwelling can do this. Otherwise there is a classic Strip Mine with Icetill Explorer.
+
+Your kill conditions are Homura, Human Ascendant and Etali, Primal Conqueror.
+
+This deck is essentially Legacy Nic Fit: it even has Veteran Explorer, among a few other creatures that die and provide additional resources. The goal is kind of to ramp a bunch early, then finish late by casting way too many spells.
+Random Thoughts
+
+2026-11-06: I haven't thought much about this deck in the last couple years. It has, until now, been a resounding disappointment to play. But I've grown a lot as a player, branched out into different games, discovered $100 budget commander, and started DMing pf2e. All of this together has meant that I have a different perspective on this deck than I ever have before. This deck is extremely fragile. It has a lot of unique effects that need to be deployed at the correct time to skirt the line between victory and defeat. Yasova, even, is not the focus of this deck. This is a value pod list. Yasova is a bonus, but ultimately unnecessary.
+
+2024-09-02: I removed Natural Order just now, not because it's bad, but because it sends the wrong message. I don't really plan on assembling a combo, I'm actually trying to set up a recursive value loop.
+
+2024-08-03: Trying to go back to an older version: lots of etbs, especially disruptive ones. I'm suspicious that I've been trying to play a control deck without any control elements. This is my attempt to fix that.
+
+2024-07-25: Noticed that now that I'm attacking more now, so I need to have a better plan for getting attacked back. I keep getting chunked unexpectedly by multiple people at once. Added some lifegain creatures, and some creatures that want to die. Removed both Jitte, as they're cool but take some time to get online. I often don't have that kind of time.
+
+2024-06-14: I realised that Homura, Human Ascendant was mostly good because he gave my board flying. I don't know why I never thought of this before, but I'm going to try playing Wonder.
+
+2024-06-07: You may notice a few key changes. Homura, Human Ascendant lost his place, as did Timeless Witness. There are many more. I noticed that I didn't do a whole lot in the midgame, but wasn't effectively transitioning to an endgame. Most importantly, the mana in this deck is tight and has always been tight. I'm attempting to add a few treasure generators like Ragavan, Nimble Pilferer, Captain Lannery Storm, and Goldspan Dragon (which I've wanted to play since its printing!). I also added Exploration because drawing 10 additional cards doesn't matter if you don't have the resources to use them.
+
+2024-01-25: I've made a whole bunch of random changes. I'm not going to explain them all, but I've been looking to improve my ability to actually play the game every game. Notable cut is Oko, Thief of Crowns for The Royal Scions because people just go rabid when they see an Oko on the stack.
+
+2023-12-28: I am uncertain whether Sol Ring should have a place in this deck's power level. It's fun and broken, yes, but at this mid-to-high power it wildly unbalances games. Access to a lot of mana very quickly turns magic from an interesting contest of resources into a fast race to the finish. When I win with an early Sol Ring I don't feel like I won, only that got lucky. I am resistant to cut it, but hesitant to leave it in. Not sure what to do about this.
+
+2023-11-29: The Delightful Froggis has entered the deck (Poison Dart Frog). I wasn't sure what to cut and this is almost certainly wrong, but I cut Haywire Mite.
+
+2023-11-12: I decided to remove Fling, Thud, Reckless Abandon, and Collateral Damage and have instead included 4 creatures. I noticed that I was having trouble maintaining a board presence, and this was costing me games. So instead I'm trying to focus more on that. I added Swiftfoot Boots, Haywire Mite, Reclamation Sage, and Bazaar Trader. This is not the Trader's first time in my deck, I think it's better than I give it credit.
+
+2023-10-28: I often find myself in a position where none of my cards really stabilise me against my opponents. I find I don't really have a problem winning if I have one of Xenagos, God of Revels or Zopandrel, Hunger Dominus, but both are a little overkill. I'm going to try swapping Zopandrel for Hornet Queen as a way of keeping my opponents at bay.
+
+2023-10-23: Clever Impersonator is fun and funny, but I found myself getting my 6-drops less often. I found myself looking for a bit more artifact/enchantment hate, and decided it was time for Acidic Slime to come back as a good value body that can quickly kill a problem before serving as a stepping stone to pod for my better cards (I haven't had Homura, Human Ascendant much lately and I think it's because I've been personally lacking 5-drops).
+
+2023-09-20: Phyrexian Altar instead of Ashnod's Altar because I recently reacquired one, and the coloured mana is relevant for casting cheap protection or counterspells. Essentially, it lets me make unexpected plays a bit easier in exchange for on-board resources.
+
+2023-09-08: Joraga Treespeaker vs Bazaar Trader vs Reclamation Sage? I'm not sure which I prefer. Treespeaker is added early consistency and more mana in general, Bazaar Trader is a payoff for Yasova (not as good as others) and Rec Sage is good removal but costs the most. Currently going for Treespeaker, I think extra mana is good. I keep finding myself in a position where Bazaar Trader is just not good.
+
+2023-08-22: Realised after goldfishing a bit that I considered every hand without some way to sacrifice a creature basically a mulligan, sooo yeah going to fix that little detail a bit. Okay, so removing Bane of Progress and Mulldrifter may seem extreme, but I have a reason for each. Bane is a bit overkill, yes it can end games but it doesn't help me function in the early to mid game and does nothing if my opponents don't rely on artifacts/enchantments. Mulldrifter is fine, but I'm not really a blink deck and if I'm casting it it's because I don't have the card I actually want (a sac outlet).
+
+2023-08-20: Big fan of the line Spellseeker for Neoform, Neo the spellseeker into Timeless Witness add back Neo, Neo the Witness into a 5-drop. If you include Kiki-Jiki, Mirror Breaker in the deck you can also Eternalize the witness on the following turn and activate it to get back Neo again.
+
+2023-08-18: Reckless Abandon being a sorcery (and also only 4 damage) is a surprising downside. I'd rather have more copies of Fling or something. Instead, it gets to be a Heroic Intervention which will hopefully save my board. We'll see.
+
+2023-07-28: The one time I drew Molten Primordial it was "bad" or at least bad on that particular board state. I realised I would rather play a creature that I'd actually like to cast, instead of needing to wait for an "ideal board" (especially if I'm going to pay 7 mana for this thing!), so I've gone back Scourge of Skola Vale. This was an older consideration that I had, but I think it's much better than the Primordial for my deck in general.
+
+I have been consistently weirdly unhappy to draw Dig Through Time. My deck just doesn't fill the graveyard very quickly, I keep sacrificing other creatures, so it usually costs close to its full 8. Instead, I wanted to try Molten Primordial to get a bit more of a power swing. I've seen it in other Yasova decks on here before, and it seems like a really cool card for the deck. On a similar vein, I found Treasure Cruise difficult to cast, but Mulldrifter seems better now, especially since I've started playing Kiki-Jiki, Mirror Breaker.
+
+I am suspicious that my deck is too fair. I decided to try to change that a little, to make Yasova's theft a little better. I initially was suspicious of Bazaar Trader but I think it's better than I thought. Additionally, I decided to add Kiki-Jiki, Mirror Breaker to the deck for additional value. I have some etb abilities that are nice to have a second time, as well as copying my opponents' creatures to attack twice or get additional value sounds nice. Arguably I could also play any one of the infinites, but I dislike that in a pod deck. It's too easy to make a pod chain up to the combo if I go that route.
+
+Considering adding an additional sacrifice outlet, either Collateral Damage or Ashnod's Altar. The perk of Collateral Damage is it only requires one extra mana and impacts the board meaningfully, whereas Ashnod's Altar is more of an initial commitment but is reusable ramp. I'm suspicious of Arlinn Kord because I only sometimes cast her when I have her in hand. She just costs a lot of mana for what she does.
+
+I found Time Spiral pretty hit or miss. The real problem is it's a terrible opening draw. I think my curve is too high, or I've been too conservative in my mulligans. To try to smooth things a bit, I've added Veteran Explorer. Whoops, the Exporer wasn't all that good and I wanted some incidental lifegain so now it's Gilded Goose instead.
+
+While Natural Order Feels like a pretty good addition, I've been a little more suspicious of Magus of the Order. I find it's often a blank spot in my 4-drop pod targets, so I've sought to remedy this by changing it for Glen Elendra Archmage. I remember putting the Archmage in my deck before, but wondering if I really needed it. Experience has taught me that I do.
+
+Reins of Power was removed for a similar reason to Magus of the Order (less oppressive than I hoped it would be). While it can sometimes kill a player or function as a board wipe, I found it annoying that I often lost my own board while trying to kill the person whose creatures I stole.
+
+Now playing Tranquil Frillback instead of Reclamation Sage. The extra mana is a bit of a drawback, but Frillback provides extra utility and flexibility to Rec Sage that I found myself lacking.
+
+I keep getting Fling double-kills, where I create a single large creature using Xenagos, God of Revels and/or Zopandrel, Hunger Dominus to knock one person down, and then fling it at another person. (update: I've removed both of these cards from my deck as they were a little slow and inconsistent. Xenagos, especially, is often not a creature, and this deck is already hurting for creatures).
+
+I keep losing to Mesmeric Orb or at least being greatly affected by it by it, so I added Ancient Grudge to help combat this. Grudge also lets me deal with problematic artifacts a little more reliably, though I have also considered running something similar to Bane of Progress because there are multiple artifact/enchantment themed decks in my playgroups.
+
+Something I struggle with is sometimes my redundant Yasova synergies seem pointless because I'm already winning which makes me want to take them out and replace them with more interesting cards. It feels really bad not to draw a single payoff, though.

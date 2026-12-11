@@ -1,0 +1,95 @@
+1 Anzrag's Rampage
+1 Arcane Signet
+1 Archdruid's Charm
+1 Arid Mesa
+1 Balefire Dragon
+1 Biophagus
+1 Bloodstained Mire
+1 Bloom Tender
+1 Boseiju, Who Endures
+1 Breeding Pool
+1 Cascade Bluffs
+1 Chaos Warp
+1 Chromatic Lantern
+1 Clever Impersonator
+1 Combat Celebrant
+1 Command Tower
+1 Commander's Sphere
+1 Consecrated Sphinx
+1 Craterhoof Behemoth
+1 Cryptic Command
+1 Cultivate
+1 Delayed Blast Fireball
+1 Dragonhawk, Fate's Tempest
+1 Dreamroot Cascade
+1 Entish Restoration
+1 Evendo, Waking Haven
+1 Evolving Wilds
+1 Exploration
+1 Explosive Vegetation
+1 Fanatic of Rhonas
+1 Farseek
+1 Fiery Emancipation
+1 Fire-Lit Thicket
+1 Flare of Cultivation
+1 Flooded Grove
+4 Forest
+1 Gamble
+1 Goldspan Dragon
+1 Grove of the Burnwillows
+1 Gwenna, Eyes of Gaea
+1 Herd Heirloom
+1 High Market
+1 Hinterland Harbor
+1 Hullbreaker Horror
+1 Icetill Explorer
+1 Ilharg, the Raze-Boar
+2 Island
+1 Keeper of Secrets
+1 Ketria Triome
+1 Kogla, the Titan Ape
+1 Marang River Regent
+1 Mirrorform
+1 Misty Rainforest
+1 Monstrous Vortex
+1 Mossborn Hydra
+3 Mountain
+1 Mystic Remora
+1 Nature's Lore
+1 Neyith of the Dire Hunt
+1 Nezahal, Primal Tide
+1 Old One Eye
+1 Oracle of Mul Daya
+1 Phantasmal Image
+1 Planar Engineering
+1 Polluted Delta
+1 Professional Face-Breaker
+1 Rampant Growth
+1 Rockfall Vale
+1 Rogue's Passage
+1 Rootbound Crag
+1 Sanctum of Eternity
+1 Savage Beating
+1 Scalding Tarn
+1 Seize the Day
+1 Selvala, Heart of the Wilds
+1 Sensei's Divining Top
+1 Silverback Elder
+1 Sol Ring
+1 Steam Vents
+1 Stomping Ground
+1 Stormcarved Coast
+1 Sulfur Falls
+1 Sylvan Library
+1 Temporal Manipulation
+1 Terramorphic Expanse
+1 Terror of the Peaks
+1 The Great Henge
+1 Thran Dynamo
+1 Toski, Bearer of Secrets
+1 Tyrranax Rex
+1 Vaultborn Tyrant
+1 Witch's Clinic
+1 Worldly Tutor
+
+1 Maelstrom Wanderer

@@ -1,0 +1,104 @@
+Primer
+
+The Story Begins...
+
+My Favorite GIF
+
+This is my try on Kalamax, the Stormsire.
+
+This list will be updated from time to time.
+What we want!
+
+Copies! Copies! Copies! Having fun playing Mid-Power games! ;P
+How we win
+
+This deck tries to win with a Kiki-Jiki, Mirror Breaker line, via a copied Chord of Calling or Nexus of Fate.
+Chancelog
+
+01.01.2022
+
+Did some changes to water this deck down due meta issues.
+
+06.07.21
+
+Added: Volcanic Fallout, Birds of Paradise
+
+Cut: Oversimplify, Fyndhorn Elves
+
+26.06.21
+
+Added: Isochron Scepter
+
+Cut: Roiling Regrowth
+
+22.06.21 Small change
+
+Added: Talisman of Creativity
+
+Cut: Izzet Signet
+
+21.06.21
+
+Added: Past in Flames, Manamorphose, Misty Rainforest, Scalding Tarn, Verdant Catacombs
+
+Cut: Double Vision, Double Major, Rejuvenating Springs, City of Brass, Spire Garden
+
+19.06.21
+
+Added: Peek, Simic Signet, Rhystic Study
+
+Cut: Veilstone Amulet, Thought Vessel, Ral, Storm Conduit
+
+12.06.21
+
+Added: Snow Covered Forest, Baral, Chief of Compliance, Izzet Signet
+
+Cut: Quandrix Command, Birgi, God of Storytelling, Brass's Bounty
+
+05.06.21
+
+Added: Mizzix's Mastery
+
+Cut: Bonus Round
+
+23.05.21
+
+Added: Roiling Regrowth, Abrade, Aria of Flame, Rampant Growth, Wavebreak Hippocamp, Cultivate, Guardian Augmenter
+
+Cut: Isochron Scepter, Mana Crypt, Quandrix Apprentice, Dispel, Electrolyze, Mana Geyser, Utopia Sprawl
+
+13.04.21
+
+Added: Double Major, Quandrix Apprentice
+
+Cut: Baral, Chief of Compliance, Mizzix's Mastery
+
+26.03.21
+
+Added: Alrund's Epiphany, Delay
+
+Cut: Karn's Temporal Sundering, Counterspell
+
+16.03.21
+
+Added: Mana Geyser
+
+Cut: Temporal Mastery
+
+12.02.21
+
+Added: Saw it Coming
+
+Cut: Arcane Denial
+
+05.02.21
+
+I somehow mest up to record some changes. The deck returned to its former wincon, the Kiki-Jiki-line.
+
+30.12.2020
+
+-- Snow-Covered Mountain
+
+++ Kazuul's Fury
+
+    04.12.2020 Currently testing some cards that you can find in the sideboard

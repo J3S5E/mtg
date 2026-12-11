@@ -1,0 +1,94 @@
+1 Ancient Tomb
+1 Arena of Glory
+1 Avenger of Zendikar
+1 Badgermole Cub
+1 Balefire Dragon
+1 Birds of Paradise
+1 Boseiju, Who Endures
+1 Breeding Pool
+1 Call Forth the Tempest
+1 City of Brass
+1 Colossal Skyturtle
+1 Command Tower
+1 Commercial District
+1 Consecrated Sphinx
+1 Cultivate
+1 Delighted Halfling
+1 Dragonhawk, Fate's Tempest
+1 Drakuseth, Maw of Flames
+1 Elvish Mystic
+1 Enduring Vitality
+1 Etali, Primal Conqueror
+1 Fanatic of Rhonas
+1 Farseek
+1 Fiery Islet
+4 Forest
+1 Formidable Speaker
+1 Fyndhorn Elves
+1 Ghalta, Stampede Tyrant
+1 Goreclaw, Terror of Qal Sisma
+1 Growing Rites of Itlimoc
+1 Gwenna, Eyes of Gaea
+1 Hedge Maze
+1 Improvisation Capstone
+1 Inga and Esika
+3 Island
+1 Jin-Gitaxias, Progress Tyrant
+1 Karlach, Fury of Avernus
+1 Ketria Triome
+1 Kinnan, Bonder Prodigy
+1 Kiora, Behemoth Beckoner
+1 Kogla, the Titan Ape
+1 Koma, Cosmos Serpent
+1 Koma, World-Eater
+1 Kozilek's Unsealing
+1 Llanowar Elves
+1 Mana Confluence
+1 Mana Drain
+1 Mistrise Village
+1 Misty Rainforest
+3 Mountain
+1 Nexus of Fate
+1 Nezahal, Primal Tide
+1 Nylea, Keen-Eyed
+1 Nyxbloom Ancient
+1 Ojer Kaslem, Deepest Growth
+1 Old Gnawbone
+1 Otawara, Soaring City
+1 Overlord of the Hauntwoods
+1 Pathbreaker Ibex
+1 Phyrexian Metamorph
+1 Ragavan, Nimble Pilferer
+1 Raph & Mikey, Troublemakers
+1 Rejuvenating Springs
+1 Samut, Hazoret's Champion
+1 Scalding Tarn
+1 Selvala, Heart of the Wilds
+1 Selvala's Stampede
+1 Silverback Elder
+1 Skyshroud Claim
+1 Sneak Attack
+1 Sol Ring
+1 Somberwald Sage
+1 Spire Garden
+1 Starwinder
+1 Steam Vents
+1 Stomping Ground
+1 Sylvan Library
+1 Temur Sabertooth
+1 Terror of the Peaks
+1 Thran Dynamo
+1 Thundering Falls
+1 Titan of Industry
+1 Tooth and Nail
+1 Topiary Stomper
+1 Training Center
+1 Trumpeting Carnosaur
+1 Turntimber Symbiosis
+1 Vaultborn Tyrant
+1 Waterlogged Grove
+1 Wooded Foothills
+1 Yavimaya, Cradle of Growth
+1 Zopandrel, Hunger Dominus
+
+1 Maelstrom Wanderer

@@ -1,0 +1,81 @@
+Primer
+
+Sing Along
+
+Come along with me
+
+And the butterflies and bees
+
+We can wander through the forest
+
+And do so as we please
+
+Come along with me
+
+To a cliff under a tree
+
+Where we can gaze upon the water
+
+As an everlasting dream
+
+🅐 🅓 🅥 🅔 🅝 🅣 🅤 🅡 🅔    🅣 🅘 🅜 🅔
+
+Finn Jake
+
+INTRODUCTION
+
+Adventure Time seeks to jam as many options into the command zone as possible with both partner commanders and a companion. In general the deck capitalizes on generating as much value as possible off of casting cards from places other than your hand.
+Why to play this deck | Strengths
+
+    Ridiculous card advantage once online
+    Aggro deck that doesn't fold to removal
+    Most threats are stapled to interaction on the adventure side
+    Keruga restriction doesn't prevent low cmc adventures
+
+Why not to play this deck | Weaknesses
+
+    To use Keruga, the deck is all 3+ cmc which limits ramp and mana rocks
+    Some hands/matchups are very commander dependent
+    The deck can represent a greater perceived threat due to pending adventure cards
+
+STRATEGY:
+
+Play around your commanders
+
+The early game is by far your weakest moment. With no spells that have a naturally low CMC, you are very reliant on adventure spells. Don't be afraid to bounce/burn anything that they throw your way. Or lean into the woe-is-me politics angle if that's more your speed. Once you hit 5-6 mana, get Pako rolling. Every time Pako attacks, they get bigger and effectively draw you cards.
+
+DO NOT play Haldan until there are things in exile that you want to cast. Occasionally it will make sense to drop a 1/4 just to block, but it is almost always a mistake. Think of Haldan as a 3 mana tax on whichever card has a fetch counter on it.
+
+Keruga is a threat all on her own. If you can get her in your hand early, it's worth it. If you can later drop her with a draw 1-3, that's great. Over the course of the game a lot of your spells will be cast twice and you'll draw many cards off of your opponents' decks so you'll not be hurting for card advantage.
+Rules Interactions: Exile gets weird
+
+All cards removed with Pako have fetch counters on them whether they are non-creature or not. Creatures with adventure CAN be cast using Haldan if you are casting the adventure side. Adventures cast with Haldan will no longer have fetch counters on them when they return to exile so only the large card can be cast.
+COMBOS / WIN CONS
+All the combos
+
+Aggravated Assault + Sword of Feast and Famine / Bear Umbra
+
+Combat Celebrant + Helm of the Host
+
+Anything that gives you a bunch of attacks feels like an instant win.
+Other Win Cons
+
+At it's core, this deck is an aggro deck. It gets out of hand quickly and anything else that boosts attack or lets creatures attack multiple times will quickly wrap up the game. Don't forget that attacking with Pako is comparable to drawing 2-3 cards.
+CONTENT
+Videos
+
+Coming Soon
+Other Lists
+
+Let me know if you have your own list
+CONCLUSION
+
+There's a million ways to build an adventure based deck and I'm definitely eschewing some more powerful builds in favor of flavor.
+
+For a more competitive build, I'd recommend dropping the Keruga, adding a lot of low cmc ramp and rocks, and lean into the explosive nature of the deck.
+FAQ
+
+    Question: ...
+    Answer: ...
+
+TBD

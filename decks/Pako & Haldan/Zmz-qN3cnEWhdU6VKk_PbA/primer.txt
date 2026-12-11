@@ -1,0 +1,31 @@
+Primer
+
+Foreword: This deck is a part of a collection of extremely small budget commander decks that still function as cEDH decks. All the decks included try to be under 100 and some are as low as 50. Obviously prices change overtime, so I try to keep the lists updated at some point but they may not always be up to date and could be over the budget by a bit by the time you see the list. The reason for this resource is for people that are morally against proxying cards or like to play at a local game store that doesn't allow proxies and can't afford cEDH decks, as even the more budget decks are usually still 500 dollars plus. These decks can act as a starting point to be upgraded over time or also be played together and form their own budget cEDH meta.
+Introduction
+
+This is a unique midrange deck that uses Pako, Arcane Retriever to both generate card advantage and eventually kill the table. Pako and Haldan have a lot of neat interactions and rules so make sure you read the cards a few times to fully understand (Like playing lands off Haldan).
+Gameplan
+
+The gameplan is to try and get Pako into play ASAP. We have a lot of mana dorks and ramp (and even a couple rituals) to get the engine rolling. Everytime we attack with Pako we can potentially draw up to 4 cards. We really just want to protect Pako for as long as we can, and then play Haldan to start using the cards we fetched.
+How to Win
+
+The diffirence between the 50 dollar version and this one is now we have an actual win condition outside of just killing people with combat damage. The cards we added are Time Warp and Temporal Manipulation along side Seasons Past and Mystical Tutor. The extra turn spells are good on there own but we can also now take infinite turns. All we need is Mystical Tutor and Seasons Past or an extra turn spell.
+
+Step 1. Tutor for the missing piece (either the turn spell or Seasons Past whichever one we didn't have)
+
+Step 2. Attack and exile it with Pako. Then take an extra turn.
+
+Step 3. On every new turn you will cast Seasons Past returning the turn spell and Mystical Tutor, then cast the turn spell, use Mystical Tutor to get Seasons Past on top and attack to get it back. Then eventually you will kill everyone with Pako!
+Conclusion
+
+The deck now has a goal to work towards and a combo to assemble which will make it much easier to close out games.
+
+Here's some links to slightly better and more expensive versions to work towards.
+
+$500 https://www.moxfield.com/decks/lJpo9rnp_k6er17Anj-v7g
+
+Budgetless https://www.moxfield.com/decks/SBCYdcdc4EmteUIw7Ql0Jg
+
+If you like the deck don't be afraid to hit the like button! Or if you have any questions leave them below in the comments!
+
+Cheers

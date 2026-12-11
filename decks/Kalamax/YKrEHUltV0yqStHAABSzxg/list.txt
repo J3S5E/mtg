@@ -1,0 +1,80 @@
+1 Aether Gust
+1 Ancient Animus
+1 Arcane Signet
+1 Big Score
+1 Breath Weapon
+1 Breeding Pool
+1 Cascade Bluffs
+1 Command Tower
+1 Confounding Riddle
+1 Cragcrown Pathway
+1 Crop Rotation
+1 Decisive Denial
+1 Demolition Field
+1 Discover the Impossible
+1 Electric Revelation
+1 Entish Restoration
+1 Expansion/Explosion
+1 Fact or Fiction
+1 Farseek
+1 Fertile Ground
+1 Fiery Cannonade
+1 Fists of Flame
+1 Flame Sweep
+1 Flick a Coin
+1 Flood of Recollection
+1 Flooded Grove
+7 Forest
+1 Founding the Third Path
+1 Frantic Search
+1 Gilded Goose
+1 Goblin Anarchomancer
+1 Growth Spiral
+1 Gruul Signet
+1 Harrow
+1 Hunter's Insight
+1 Impulse
+1 Insidious Will
+9 Island
+1 Isochron Scepter
+1 Izzet Charm
+1 Izzet Signet
+1 Joint Exploration
+1 Karplusan Forest
+1 Make Disappear
+8 Mountain
+1 Narset's Reversal
+1 Natural State
+1 Nature's Claim
+1 Nature's Lore
+1 Prismari Command
+1 Ral, Storm Conduit
+1 Refuse/Cooperate
+1 Reiterate
+1 Reverberate
+1 Riverglide Pathway
+1 Shivan Reef
+1 Simic Signet
+1 Slip Out the Back
+1 Snap
+1 Soul-Guide Lantern
+1 Soul's Fire
+1 Steam Vents
+1 Stomping Ground
+1 Stubborn Denial
+1 Supreme Will
+1 Talisman of Creativity
+1 Talisman of Curiosity
+1 Temur Charm
+1 Thrill of Possibility
+1 Tribute to the Wild
+1 Twinferno
+1 Unexpected Windfall
+1 Unleash Fury
+1 Unwind
+1 Wild Growth
+1 Wyll's Reversal
+1 Yavimaya Coast
+1 You Find the Villains' Lair
+
+1 Kalamax, the Stormsire

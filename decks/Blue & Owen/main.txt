@@ -1,0 +1,92 @@
+1 Blue, Loyal Raptor (REX) 8
+1 Owen Grady, Raptor Trainer (REX) 16
+1 Agent's Toolkit (NCC) 66
+1 Agonasaur Rex (DFT) 151
+1 Apex Altisaur (C19) 31
+1 Arcane Signet (EOC) 53
+1 Barkchannel Pathway // Tidechannel Pathway (PLST) KHM-251
+1 Beast Within (EOC) 93
+1 Birds of Paradise (SLD) 1675
+1 Blasphemous Act (ECC) 89
+1 Bonehoard Dracosaur (LCI) 134
+1 Colossal Dreadmaw (SLD) 740
+1 Breeding Pool (EOE) 251
+1 Carnage Tyrant (SLD) 1174
+1 Castle Garenbrig (PLST) ELD-240
+1 Cavern of Souls (2X2) 320
+1 Chaos Warp (SLD) 741
+1 Command Tower (REX) 26
+1 Cragcrown Pathway // Timbercrown Pathway (PLST) ZNR-261
+1 Cresting Mosasaurus (REX) 2
+1 Cultivate (ECC) 103
+1 Curious Altisaur (LCC) 90
+1 Dino DNA (REX) 20
+1 Dreamroot Cascade (WHO) 273
+1 Etali, Primal Conqueror // Etali, Primal Sickness (MOM) 137
+1 Fanatic of Rhonas (MH3) 152
+1 Farseek (RAV) 163
+1 Finale of Devastation (CMM) 289
+5 Forest (REX) 25
+1 Garruk's Uprising (M21) 186
+1 Ghalta, Primal Hunger (FDN) 222
+1 Ghalta, Stampede Tyrant (LCI) 185
+1 Gift of the Viper (MH3) 156
+1 Hulking Raptor (LCI) 191
+1 Hunting Velociraptor (REX) 4
+1 Polyraptor (SLD) 1391
+2 Island (REX) 22
+1 Karplusan Forest (PLST) M3C-351
+1 Ketria Triome (PLST) IKO-250
+1 Kodama's Reach (LCC) 245
+1 Kogla and Yidaro (MOM) 244
+1 Life Finds a Way (REX) 5
+1 Lurking Predators (PLST) M10-190
+1 Marauding Raptor (LCC) 228
+1 Misty Rainforest (MH2) 250
+1 Monster Manual // Zoological Study (CLB) 242
+1 Mossfire Valley (FIC) 407
+1 Mosswort Bridge (TDC) 379
+4 Mountain (REX) 24
+1 Nature's Lore (EOC) 101
+1 Nesting Grounds (MH3) 302
+1 Nezahal, Primal Tide (PLST) RIX-45
+1 Path of Ancestry (PLST) M3C-363
+1 Pit of Offerings (LCI) 278
+1 Quartzwood Crasher (LCC) 281
+1 Rampant Growth (C21) 204
+1 Ravenous Tyrannosaurus (REX) 18
+1 Regal Behemoth (LCC) 251
+1 Regal Imperiosaur (DFT) 177
+1 Rejuvenating Springs (CMM) 424
+1 Return of the Wildspeaker (MKC) 181
+1 Rhythm of the Wild (RNA) 201
+1 Rishkar's Expertise (WOC) 130
+1 Rockfall Vale (MID) 266
+1 Runic Armasaur (LCC) 256
+1 Savage Order (REX) 6
+1 Savage Stomp (LCC) 257
+1 Scalding Tarn (MH2) 254
+1 Scion of Calamity (LCC) 93
+1 Slippery Bogbonder (NCC) 312
+1 Smuggler's Surprise (OTJ) 180
+1 Sol Ring (ZNC) 120
+1 Regisaur Alpha (SLD) 1393
+1 Spire Garden (BBD) 85
+1 Stomping Ground (EOE) 258
+1 Sylvan Library (DMR) 179
+1 The Skullspore Nexus (LCI) 212
+1 Thrashing Brontodon (J22) 92
+1 Three Visits (CMM) 913
+1 Thundering Falls (MKM) 269
+1 Topiary Stomper (LCC) 261
+1 Training Center (CMM) 434
+1 Tranquil Frillback (MAT) 24
+1 Wayward Swordtooth (SLD) 1392
+1 Etali, Primal Storm (SLD) 1389
+1 Tyrite Sanctum (CMM) 1049
+1 Vaultborn Tyrant (BIG) 20
+1 Rampaging Ferocidon (SLD) 1390
+1 Warstorm Surge (AFC) 149
+1 Welcome to . . . // Jurassic Park (REX) 7
+1 Wooded Foothills (MH3) 467
+1 Wrathful Raptors (LCC) 88

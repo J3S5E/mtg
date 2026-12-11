@@ -1,0 +1,127 @@
+
+Primer
+
+🎭 Welcome, Fool 🎭
+
+Keep your hand empty and cast from elsewhere, don't be shy,
+
+Maximize your payoffs, watch your opponents fly.
+
+Outvalue them swiftly, snowball to win,
+
+With each spell you cast, let the victory begin.
+
+🎭 COMBOES & SYNERGIES - Secrets to sway with the frog’s play
+
+🈲 Deadly-Medley
+
+Food chain's power lets Squee be recast,
+
+Infinite damage, your foes won't last.
+
+Food Chain + Squee, the Immortal + any of the following:
+
+    Flaming Tyrannosaurus
+    Keeper of Secrets
+    Memory Worm
+    Impending Flux
+    Agate Instigator
+    Molten Gatekeeper
+    Terror of the Peaks
+    Devilish Valet only kills 1 opponent
+
+🏵️ Flower Power
+
+Lands and creatures hand in hand,
+
+Exponential growth so grand.
+
+Scute Swarm + Devilish Valet + play extra land cards
+
+Ashaya, Soul of the Wild + any landfall creature:
+
+    Scute Swarm
+    Lotus Cobra
+    Avenger of Zendikar
+    Nissa, Resurgent Animist
+    Tireless Provisioner
+
+🎭 ENGINES - Generating gain while inflicting pain
+
+🐸 Engines Cretins
+
+▶ Eruth, Tormented Prophet / Uba Mask:
+
+Hand empty? She's the best.
+
+Draw from exile, beat the rest.
+
+❗Fetch them (or Sensei's Divining Top) with tutors: Fauna Shaman / Loyal Inventor
+
+▶ Song of Creation:
+
+It boosts Flubs’ power,
+
+Minimizing the flaw,
+
+Less of that discard, more of that draw
+
+▶ Tlincalli Hunter:
+
+Recycle, from neglect reconcile,
+
+Revive for free, with flair and guile!
+
+🌞 Damage Carnage
+
+Damage dealt as you cast from afar,
+
+Exile's power will make you a star.
+
+    Passionate Archaeologist
+    Flaming Tyrannosaurus
+    Keeper of Secrets
+    Memory Worm
+    Impending Flux
+    Laelia, the Blade Reforged
+
+🌡️Roast Toast [CURRENTLY TESTING]
+
+With each creature cast, toast them to burn,
+
+Enemies fall, never return.
+
+    Agate Instigator
+    Molten Gatekeeper
+    Terror of the Peaks
+
+❗Great synergy with Scute Swarm
+
+❗You can sacrifice Molten Gatekeeper to Food Chain for 4 red mana, pay one red to recast him for his unearth cost, and then sac him again for a total of 7 mana
+
+🌻 Reduction Compulsion
+
+To unleash spells from far and wide,
+
+Reduce the mana, let none hide.
+
+    Doc Aurlock, Grizzled Genius
+    Party Thrasher
+    Goblin Anarchomancer
+    Animar, Soul of Elements
+    Tlincalli Hunter
+    Eladamri, Korvecdal
+
+🎭 NOTES - Here’s the tale of testing detail
+
+    This deck currently requires quite a bit of set up to pop off, which is acceptable for casual tables but I want to take it a step further. I'll keep testing it to find what works best and then find ways to streamline it via tutors etc.
+
+    Timing when to drop Flubs is really tricky. It's better to wait until you have discard payoffs set up or ways to cast from exile.
+
+    Packing removal in this deck is not easy... it's mostly a creature deck and reliable removal in these colours is hard to find. Trickster's Elk is one of the few good creatures that also double up as removal.
+
+    Having only two cards in hand sucks, especially if one's a land and the other's not. You’ll have to decide whether to play the land and drop the nonland card or vice versa, unless you have discard payoffs on the field.
+
+    Adventure spells are awesome because I can cast them again from exile (or even just cast the adventure side from exile if I exile a card with an adventure from the top of my deck!). They’re way better than Foretell, Madness, or Plot since those need to be in my hand to work.
+
+    I need to make sure every spell is useful when cast, no matter the board state. I’ll have to tweak my deck to address that, as sometimes I end up exiling spells that are only good in specific situations.

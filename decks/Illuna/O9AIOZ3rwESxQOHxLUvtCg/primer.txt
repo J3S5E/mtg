@@ -1,0 +1,44 @@
+Primer
+
+Idea 2026 update:
+
+The strength of the deck is that every illuna mutate trigger gets you exactly what you want because you only run a few non land permanenents. Use mutate as a tutor placing the card on board.
+
+Playing the deck:
+
+Starting hand: At least 3 lands + at least 2 ramp spell. You need to be able to have blue, red and green with your starting hand. Bonus: 3 ramp spell is good even better if it's 3 ramp spell at 2 meaning you'll have 7 lands turn 4. At least one protection spell is good to make sure you keep illuna once on board. One mutate spell or damage doubleur is ok.
+
+Turn 1: Just LAND DROP. If you have protect the rider you can do the 1/1 pilot to mutate later giving pseudo haste to illuna.
+
+Turn 2: RAMP with instant/sorceries.
+
+Turn 3: RAMP with instant/sorceries. 2 times if possible. Try to keep your interraction to protect illuna or stop an inevitable win.
+
+Turn 4: PLAY A CREATURE (or illuna if you have no creature in hand) hopefully with a protection spell to protect it (counter or a spell giving hexproof). By playing a creature first, if it is removed, you can still cast illuna next turn. If it stays, illuna can still attack next turn by casting it on top and you get a mutate trigger. *If you already have an eldrazi spawn, a fractal or a pilot token on board because of the previous turns, you can mutate illuna on it and attack the fastest deck already.
+
+Turn 5: ATTACK WITH ILLUNA. The goal is to always kill the fastest deck first. You wanna muate or drop your damage doubleur before you attack.
+
+Turn 6+: Keep interracting and killing the immediate threat until you win.
+
+2026 update note:
+
+After playing more than 50 games. I realised that the best way to win is to play the deck voltron instead of trying to cheat random high value permanent. Etali, for example, is a really strong permanent to drop BUT it rarely win you the game against strong deck because it is not in itself an instant win, it doesn't remove a player and it doesn't stop them from winning. I recommend to let it in the deck if you are winning too much. I updated the deck with almost only the best damage doubleur I could find. The ones that double the power and thoughness and are easy to cast from your hand if needed are the best. I kept only the lowest cost mutate creature. Every flip into a mutate creature is a missed flip. If the cost is low at least you can try again.
+
+The best drop to get: Moraug or Mightform harmonizer. They both allow you to one shot someone on the turn they drop with a fetch land or a ramp spell. You can One shot someone turn 5 easily if you get that.
+
+Keep in mind that you want 3 things in the deck and you only want the best of them: Damage doubleur, ramp, protection
+I included 2 boardwipes that don't kill Illuna.
+
+INITIAL PRIMER Idea:
+
+The strength of the deck is that it can rarely miss because it only runs valuable permanents. (All the ramp is on non permanent).
+
+Playing the deck:
+
+1: Ramp with rituals and other instant/sorceries to be able to mutate as soon as possible whether it is by casting Illuna and mutating under it or casting a creature and putting Illuna on top.
+
+2: Enjoy a big free drop or start again.
+
+3: Etali with infect or Giggling skitterspike can win you the game. Otherwise all the doubling damage or power effects can win you the game with a board or Chandra’s ignition.
+
+Tips: • If you can, wait to land drop AFTER the illuna trigger in case you get a permanent with landfall triggers • Always attack AFTER the Illuna effect in case what you get change your attack • If you mutate Auspicious Starix on Illuna, do the Illuna trigger first in case you get a permanent with landfall triggers (except if you play Ureni and really need his removal effect in a particular situation). 

@@ -1,0 +1,23 @@
+Primer
+
+Mt. Fool: A Flubs and Valakut Love Story
+
+I'm a huge fan of high-power decks with unexpected and obscure win-cons. I (and my LGS) enjoy the "WTF is that card?", so this deck is built in that style.
+
+Flubs wants to play land storm ("you may play an additional land per turn") and has access to red, so I set out to build a high-power deck with Valakut, the Molten Pinnacle as the primary win-con. The clearest way to get there is prismatic omen, Dryad of the Ilysian Grove, or realmwright followed by land copy and trigger doublers to do 6, 9, or 12+ damage on all those extra land drops per turn. That can be lethal but the build is inconsistent, easily disrupted, and doesn't quite have that "WTF" signature.
+
+Given all the land tutors for my beloved Valakut, it would be so much easier if there was an Urborg, Tomb of Yawgmoth or Yavimaya, Cradle of Growth for mountains. F*ck it. I guess I'll have to build one.
+
+Enter magical hack, mind bend, and spectral shift, all of which change one basic land type to another on any permanent or spell permanently. So let's change that word "Swamp" on Urborg to "Mountain" for the rest of the game. Now we're talking!
+
+    WTF. You aren't running any removal? Valakut is removal via creature or player
+
+    WTF. How do you protect Flubs? I'm ramping like a madman with 10+ mana on turn 5. I'll recast the fool.
+
+    WTF. How are you going to stop the archenemy onslaught of attacks? See creature and player removal. If I’m worried, I usually keep an unactivated fetch or two so that I can do a bunch of instant-speed damage to any target. As always, the answer is more mountain slap.
+
+    WTF. Why aren't you running any of the landfall staples like scute swarm? Don't need to and it dilutes the primary goal of the deck
+
+    WTF. Why is this deck so expensive? I've moved the dual lands to "considering" because they pumped up the price without making a huge difference. Moving those dropped the price almost 2k.
+
+Let's go slap people with mountains!

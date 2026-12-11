@@ -1,0 +1,41 @@
+Primer
+
+Edit: This primer is from the deck's first iteration and some cards have been swapped out since. Leaving it as-is since it's still mostly relevant for explaining the deck's overall theme.
+Theme
+
+I wanted to build a Flubs deck that was less combo/storm, and more toolbox-y. I love the idea of playing with an empty hand, with only the resources on your board, and in your graveyard or exile. You're "all in": hoping your board state is good enough, and if not, hoping you can rip something off the top to help.
+Why not "that" Flubs deck?
+
+A common (c)EDH way to build Flubs is storm, with "cheerios" cards to loop through your deck, increase your storm count, and then Brain Freeze someone to death. While this seems admittedly super fun in cEDH, I just don't love combo decks in casual formats, because they're usually consistent above all else, and not also flexible and resilient. I wanted to see what a flexible, resilient, more casual, and more versatile Flubs deck could look like.
+
+(But not too terribly casual - I also have been watching way, waaaaaay too much North 100 Showdown (A Canadian Highlander Throwdown), and between this and playing my Horde of Notions deck, I've developed an aversion to cards that cost 4 or more. Maybe this is me yearning for the days of Tiny Leaders again, but I want to feel like I'm doing something with my deck. I already have so many "battlecruiser" style decks that one spell per turn feels bad.)
+Ok so what's the theme then smart guy
+
+Lands - and specifically, land creatures - matter. Flavorfully, I love the idea of Flubs stumbling through the world, and the more places he goes, the more likely he becomes the Unwitting Instigator of Doom, accidentally waking up horrors beyond the poor frog's comprehension. The art for Flubs mirrors the art for the actual tarot card in the Rider–Waite tarot deck, in which The Fool walks unknowingly towards a cliff.
+Strategy
+
+So, that's all well and good - but how do we make this work with the commander? Flubs will punish you unless you're playing off the top of your library, cycling through one card at a time. Cheerios into storm is one way to build this deck, but what if we focus on dumping all the lands in our deck out as fast as we can? We're not going to be able to rip through our deck at breakneck combo speed, but thanks to my distaste for 4-drops, our average mana value is ~1.5. We should be able to churn through 5 or so cards per turn, adding value to the board, but nothing combo-kill level.
+Extra Land Plays
+
+To make this work, it's very nice that Flubs comes with an extra land play stapled on. We can also play more of this type of card to get more land plays -- Exploration, Azusa, Lost But Seeking, Mina and Denn, Wildborn, Radha, Heart of Keld, Oracle of Mul Daya, Summer Bloom, and of course, the Flubs autoinclude Song of Creation. I chose Radha over Augur of Autumn or Courser of Kruphix because, well, I like Radha, but also because she gets bigger based on how many lands we have in play, which is The Thing We Are Trying To Do.
+
+Of course, you can hardly play these "extra land" cards without considering fetch lands, land recursion engines like Ramunap Excavator and Walk-in Closet // Forgotten Cellar, and landfall all-stars like Tireless Provisioner (incredible in this deck - a free treasure on a land play?), Tireless Tracker, Scute Swarm and Springheart Nantuko. These can run away with the game if left unchecked.
+Get that card out of my hand, please
+
+The downside of Flubs' ability is that if you had any cards in your hand when you cast that spell just now, you've gotta discard one. This happens before the resolution of your spell, since the ability triggers and goes on the stack on top. It's no secret that this means card draw is slightly taboo here, as it'll cause you to discard. To get the most value, you'll want to put cards anywhere else - on top of your library (Mystical Tutor, Noxious Revival, Sensei's Divining Top), in exile face-up (Reckless Impulse, Valakut Exploration, Eruth, Tormented Prophet, Embrace the Unknown), in exile face-down (Jace Reawakened (great since we play a lot of things under 4 cmc!), Stingerback Terror (wow, thanks, I do have no hand!), Ravenform), in the graveyard (Life from the Loam, Scapeshift, Urza's Saga), or straight up into play (Green Sun's Zenith, Crop Rotation).
+
+There's also a lot of permanents that could help interact when you'd normally hold a card up in your hand, like Malevolent Hermit and Glen Elendra Archmage for countering spells, or Haywire Mite and Cankerbloom for removing enchantments and artifacts. And, of course, planeswalkers are a great source of recurring value, and both Wrenn and Six and Wrenn and Realmbreaker play into our gameplan quite nicely.
+
+(There's an argument for playing miracles in this deck, and it does fit the flavor quite well, but since we're drawing multiple cards a turn, it's fairly likely we'll draw into our miracle when it's not the first card drawn on our turn.)
+Land Creatures Matter
+
+While this deck has plenty of creatures, they're quite small, and are mostly for utility. They don't attack very well into gummed-up commander tables. The real midrange-style beats come in courtesy of ye olde Raging Ravine, Restless Ridgeline, Restless Spire, Restless Vinestalk, Hall of Storm Giants, and Lair of the Hydra. The idea being that, if we can get enough lands and mana, get a Blossoming Tortoise, Sylvan Advocate, or even a Tatyova, Steward of Tides in play, we'll be able to make profitable attacks. Primal Adversary, Kamahl's Will and Rude Awakening can animate a ton of lands at once, with the latter also being a great way to untap for more mana, restarting the Flubs engine.
+Flubs Woke Another Demon
+
+Now, we have a lot of value, and can probably grind well, but what about the flavor? Dark Depths + Thespian's Stage is the perennial lands combo and it fits in here (chef's kiss) perfectly flavor and strategywise. Continuing the lands-to-large-lads trend, Arixmethes, Slumbering Isle seems too fun not to play. Finally, Titania, Gaea Incarnate isn't too far out of reach thanks to Green Sun's and Crop Rotation.
+
+And... I know I said we wouldn't go there, but Elemental Eruption seems quite fun, even if it'll only make 3-4 flyers most of the time.
+
+I can hear you shouting at me: "Hey! You put Dark Depths + Thespian's Stage in here! That's a combo! You said you hated combos!" Dear reader, you misunderstand me. This isn't a combo deck - it's a deck which has a combo in it, and that combo does not win the game on the spot in Commander. It might in 1v1-20-life-traditional-Magic, but here we have a slowly telegraphed 20/20 that's perfectly interactable. Sure, it has evasion, and it's indestructible, but I have to play the lands, or play Scapeshift, activate the Thespian's Stage, make the 20/20, and boy, that 20/20 sure does have summoning sickness and is waiting around to eat a Swords to Plowshares!
+
+You could make an argument here for Thing in the Ice, or Ludevic's Test Subject as well on flavor. The former is great, but this is a very creature-heavy deck, and it bounces Flubs and everything else when it flips. The latter could be fun, but I'm unsure on it at the moment.

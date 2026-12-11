@@ -1,0 +1,93 @@
+1 Aberrant
+1 African Swallow
+1 All Will Be One
+1 Arcane Signet
+1 Atalan Jackal
+1 Bane of Progress
+1 Bard Class
+1 Beast Whisperer
+1 Benevolent Hydra
+1 Berta, Wise Extrapolator
+1 Bighorner Rancher
+1 Biophagus
+1 Branching Evolution
+1 Breeding Pool
+1 Champion of Lambholt
+1 Chromatic Lantern
+1 Clamavus
+1 Command Tower
+1 Copperline Gorge
+1 Defiler of Vigor
+1 Dinosaur Egg
+1 Evolution Sage
+1 Fabled Passage
+1 Fierce Empath
+1 Forbidden Orchard
+5 Forest
+1 Forgotten Ancient
+1 Frontier Bivouac
+1 Garruk's Uprising
+1 Halana and Alena, Partners
+1 Hardened Scales
+1 Hedge Maze
+1 Herald of Secret Streams
+1 Hydroid Krasis
+1 Incubation Druid
+1 Ingenious Prodigy
+1 Inspiring Call
+3 Island
+1 Jin-Gitaxias, Progress Tyrant
+1 Kami of Whispered Hopes
+1 Karlach, Fury of Avernus
+1 Karplusan Forest
+1 Kediss, Emberclaw Familiar
+1 Ketria Triome
+1 Kodama of the West Tree
+1 Llanowar Reborn
+1 Magus of the Wheel
+1 Mosswort Bridge
+3 Mountain
+1 Mulldrifter
+1 Not of This World
+1 Ochre Jelly
+1 Omnath, Locus of Mana
+1 Opal Palace
+1 Overflowing Basin
+1 Ozolith, the Shattered Spire
+1 Pir, Imaginative Rascal
+1 Plaza of Heroes
+1 Quirion Beastcaller
+1 Railway Brawler
+1 Rainbow Vale
+1 Reflecting Pool
+1 Rejuvenating Springs
+1 Rhythm of the Wild
+1 Rockfall Vale
+1 Ruric Thar, the Unbowed
+1 Sakura-Tribe Elder
+1 Shivan Devastator
+1 Shivan Reef
+1 Sol Ring
+1 Spire Garden
+1 Steam Vents
+1 Stomping Ground
+1 Stormcarved Coast
+1 Surrak and Goreclaw
+1 Temur Ascendancy
+1 The Ozolith
+1 The Pride of Hull Clade
+1 The Skullspore Nexus
+1 Tireless Provisioner
+1 Toothy, Imaginary Friend
+1 Topiary Lecturer
+1 Torgal, A Fine Hound
+1 Tribute to the World Tree
+1 Tyranid Prime
+1 Tyrant Guard
+1 Veteran Explorer
+1 Vorinclex, Monstrous Raider
+1 Wandering Archaic
+1 Warden of the Grove
+1 Wildwood Scourge
+
+1 Animar, Soul of Elements

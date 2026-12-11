@@ -1,0 +1,7 @@
+1 Dragon (TLTC) 14
+1 Food (TLTR) 11
+1 Goblin (TLTC) 8
+1 Orc Army (TLTR) 5
+1 Orc Army (TLTR) 6
+1 Treasure (TLTR) 12
+1 Wraith (TLTC) 7

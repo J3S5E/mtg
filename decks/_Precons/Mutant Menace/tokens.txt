@@ -1,0 +1,5 @@
+1 Alien (TPIP) 6
+1 Clue (TPIP) 11
+1 Zombie Mutant (TPIP) 7
+1 Copy (TPIP) 1
+1 Radiation (TPIP) 22
